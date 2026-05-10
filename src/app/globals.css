@@ -64,3 +64,15 @@ body {
   outline-offset: 2px;
   border-radius: 6px;
 }
+
+/* Hide scrollbars on swipe carousels (mobile VideoTestimonials) while
+   keeping scroll/swipe behaviour intact. The default custom scrollbar
+   above looks heavy on a horizontal carousel and competes visually with
+   the cards underneath. */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

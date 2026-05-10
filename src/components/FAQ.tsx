@@ -1,16 +1,56 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Plus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Reveal from "./Reveal";
-import { FAQ as FAQS } from "@/lib/content";
+import { FAQ as FAQS, SITE } from "@/lib/content";
+
+/**
+ * Render a string with any embedded http(s) URLs converted into clickable
+ * anchor tags. Keeps content as plain strings in `content.ts` (no JSX), but
+ * still gives visitors a clickable link when an answer references a URL.
+ *
+ * Trailing punctuation that often gets glued to URLs in prose ('.', ',',
+ * ')' etc.) is split off so the link doesn't capture it.
+ */
+function linkify(text: string): ReactNode[] {
+  const pattern = /https?:\/\/[^\s<>"]+/g;
+  const out: ReactNode[] = [];
+  let last = 0;
+  let key = 0;
+  let m: RegExpExecArray | null;
+  while ((m = pattern.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    let url = m[0];
+    let trail = "";
+    while (/[.,);!?]$/.test(url)) {
+      trail = url.slice(-1) + trail;
+      url = url.slice(0, -1);
+    }
+    out.push(
+      <a
+        key={`url-${key++}`}
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-dawn-500 hover:text-dawn-600 underline underline-offset-4 decoration-dawn-300/60 hover:decoration-dawn-500 transition-colors break-all"
+      >
+        {url}
+      </a>,
+    );
+    if (trail) out.push(trail);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
 
 export default function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="py-24 md:py-32 bg-mountain-50">
+    <section id="faq" className="py-20 md:py-28 bg-mountain-50">
       <div className="max-w-4xl mx-auto px-6 lg:px-10">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.28em] text-dawn-500 font-medium text-center">
@@ -62,7 +102,7 @@ export default function FAQ() {
                         className="overflow-hidden"
                       >
                         <p className="px-6 md:px-7 pb-6 text-mountain-600 leading-relaxed">
-                          {f.a}
+                          {linkify(f.a)}
                         </p>
                       </motion.div>
                     )}
@@ -72,6 +112,24 @@ export default function FAQ() {
             );
           })}
         </div>
+
+        {/* Quiet tail softener — bridges the abrupt FAQ end into the
+            BookingForm. No button, no card; just a sentence with the
+            WhatsApp link inline. */}
+        <Reveal delay={0.1}>
+          <p className="mt-12 text-center text-mountain-500 italic max-w-xl mx-auto leading-relaxed">
+            Still wondering? The simplest path is{" "}
+            <a
+              href={SITE.whatsappUrlGeneral}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-dawn-500 hover:text-dawn-600 underline underline-offset-4 decoration-dawn-300/50 hover:decoration-dawn-500 transition-colors not-italic"
+            >
+              a one-line message
+            </a>
+            {" "}— often where the clearest first conversation begins.
+          </p>
+        </Reveal>
       </div>
     </section>
   );

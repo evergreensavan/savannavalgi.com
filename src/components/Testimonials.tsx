@@ -32,10 +32,11 @@ export default function Testimonials() {
       <div className="relative max-w-4xl mx-auto px-6 lg:px-10 text-center">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.28em] text-dawn-300 font-medium">
-            Voices from the cohort
+            From the people I&apos;ve sat with
           </p>
           <h2 className="font-display text-4xl md:text-5xl mt-4 leading-tight">
-            What stays with them.
+            What they say,{" "}
+            <span className="italic text-dawn-300 font-normal">in their own words.</span>
           </h2>
         </Reveal>
 

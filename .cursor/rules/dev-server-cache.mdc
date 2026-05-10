@@ -1,0 +1,62 @@
+---
+description: Recurring Next.js dev-server cache desync — diagnosis and one-shot fix. Apply preemptively after structural edits so the user never sees an unstyled page.
+alwaysApply: true
+---
+
+# Dev-server cache desync (recurring)
+
+This project's `next dev` server frequently desyncs after non-trivial edits — file
+deletions, large component refactors, route additions, or running `pnpm build`
+while `pnpm dev` is also running. When desynced, the page renders as **raw HTML
+with no Tailwind styles** (looks like a plain text outline of links).
+
+## How to recognise it
+
+User sends a screenshot showing:
+- The site rendering as bullet-point links, no colors, no layout
+- CSS/JS chunk requests returning 404 in the browser console
+- Hot reload appears to "do nothing" after an edit
+
+## The fix (always the same — do it without asking)
+
+Run from the project root (`/Users/snavalgi/Desktop/building-awarenessWithSavan`):
+
+```bash
+pkill -9 -f "next dev"; pkill -9 -f "next-server"
+sleep 1
+lsof -ti:3000 2>/dev/null | xargs -r kill -9 2>/dev/null
+rm -rf .next
+pnpm dev
+```
+
+Then ask the user to **hard-refresh** (`Cmd+Shift+R`) the page.
+
+## When to apply preemptively
+
+Don't wait for the user to flag the broken page. Run the fix proactively after:
+
+1. Deleting a component that was imported elsewhere
+2. Moving a large block of JSX between sections (e.g. moving a `<figure>`
+   from one section to another)
+3. Renaming or restructuring routes under `src/app/`
+4. Running `pnpm build` while `pnpm dev` is also running
+5. Any error in the dev-server terminal mentioning "ENOENT", "Cannot find module",
+   or "Failed to load chunk"
+
+## Background notes
+
+- **Node version mismatch is a red herring**: `package.json` wants Node 20.x but
+  the user's machine runs Node 18.20.8 + pnpm 8.15.9. This produces a `WARN` on
+  every `pnpm dev` startup but is unrelated to the cache issue.
+- **Don't run `pnpm dev` and `pnpm build` simultaneously** — they fight over
+  `.next/`. Always kill dev before building, or use `pnpm build` for sanity
+  checks only when you're not actively expecting hot-reload to work.
+- Multiple stale `next-server` processes can linger if previous sessions
+  weren't shut down cleanly. The `pkill -9 -f "next-server"` step catches them.
+
+## What NOT to do
+
+- Don't tell the user to "just refresh" — the cache is poisoned, refresh alone
+  doesn't fix it.
+- Don't try `next dev --turbo` or other flags as workarounds.
+- Don't reinstall `node_modules` — that's not the issue.

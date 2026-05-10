@@ -1,38 +1,53 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import Unique from "@/components/Unique";
-import Practice from "@/components/Practice";
-import Curriculum from "@/components/Curriculum";
-import CallCTA from "@/components/CallCTA";
-import Experience from "@/components/Experience";
-import Teacher from "@/components/Teacher";
-import Learn from "@/components/Learn";
-import Venue from "@/components/Venue";
-import Pricing from "@/components/Pricing";
-import Testimonials from "@/components/Testimonials";
+import Offerings from "@/components/Offerings";
+import VideoTestimonials from "@/components/VideoTestimonials";
+import WhyMe from "@/components/WhyMe";
+import MyStory from "@/components/MyStory";
+import CushionNotes from "@/components/CushionNotes";
 import Instagram from "@/components/Instagram";
 import FAQ from "@/components/FAQ";
-import RegisterForm from "@/components/RegisterForm";
+import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 
+/**
+ * Homepage flow — story-first ordering, condensed for scanability.
+ *
+ *   Header → Hero  (value prop, both CTAs)
+ *   MyStory (condensed)  → 3 beats + pull-quote + "Read the full story" CTA
+ *                          (full 9-beat arc lives at /story)
+ *   Offerings      (what I offer — 3 paths, each card links to its deep-dive)
+ *   WhyMe          (why work with me — 4 trust pillars + signature pull-quote)
+ *   Voices         (real video testimonials — proof from people I've sat with)
+ *   CushionNotes   (texture of the practice — meditation reflections)
+ *   Instagram      (visual breath, link out)
+ *   FAQ            (answers the held questions)
+ *   BookingForm    (final WhatsApp CTA)
+ *
+ * Dedicated routes (not on homepage):
+ *   - Story full arc       → /story
+ *   - ClarityCall deep-dive → /clarity-call
+ *   - LevelUp deep-dive    → /level-up
+ *   - 3-Month deep-dive    → /coaching
+ *   - Spaces (community)   → /spaces
+ *
+ * NotTherapy was deleted as a standalone section — its clarifying line
+ * ("Not therapy · Coaching = clarity + action") now lives inline in the
+ * Offerings intro.
+ */
 export default function Home() {
   return (
     <main className="overflow-x-hidden">
       <Header />
       <Hero />
-      <Unique />
-      <Practice />
-      <Curriculum />
-      <CallCTA />
-      <Experience />
-      <Teacher />
-      <Learn />
-      <Venue />
-      <Pricing />
-      <Testimonials />
+      <MyStory condensed />
+      <Offerings />
+      <WhyMe />
+      <VideoTestimonials />
+      <CushionNotes />
       <Instagram />
       <FAQ />
-      <RegisterForm />
+      <BookingForm />
       <Footer />
     </main>
   );
