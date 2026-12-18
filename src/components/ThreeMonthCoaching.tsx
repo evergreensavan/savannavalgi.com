@@ -11,6 +11,7 @@ import {
   ArrowRight,
   HeartHandshake,
   Instagram,
+  ListChecks,
   MessageCircle,
 } from "lucide-react";
 
@@ -96,7 +97,22 @@ export default function ThreeMonthCoaching() {
           </div>
         </Reveal>
 
-        {/* ──────────────────────── how it works (3 steps) ─────────────────────── */}
+        {/* ─────────────────────────── why three months ─────────────────────────── */}
+        <Reveal delay={0.05}>
+          <div className="mt-20 grid lg:grid-cols-12 gap-8">
+            <div className="lg:col-span-5">
+              <h3 className="text-xs uppercase tracking-[0.24em] text-dawn-500 font-medium">
+                {THREE_MONTH.whyHeading}
+              </h3>
+              <div className="mt-3 h-px w-12 bg-dawn-300" />
+            </div>
+            <p className="lg:col-span-7 font-display text-xl md:text-2xl text-mountain-700 leading-snug">
+              {THREE_MONTH.whyBody}
+            </p>
+          </div>
+        </Reveal>
+
+        {/* ──────────────────────── what we work on (6 steps) ─────────────────────── */}
         <div className="mt-24">
           <Reveal>
             <div className="flex items-center gap-3 text-dawn-500">
@@ -107,9 +123,9 @@ export default function ThreeMonthCoaching() {
             </div>
           </Reveal>
 
-          <div className="mt-8 grid md:grid-cols-3 gap-5">
+          <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {THREE_MONTH.steps.map((s, i) => (
-              <Reveal key={s.n} delay={i * 0.06}>
+              <Reveal key={s.n} delay={(i % 3) * 0.06}>
                 <div className="relative h-full p-7 rounded-2xl bg-ivory-50 border border-mountain-100 hover:border-dawn-300 hover:shadow-soft transition-all duration-500 overflow-hidden">
                   <span
                     aria-hidden
@@ -130,12 +146,30 @@ export default function ThreeMonthCoaching() {
             ))}
           </div>
 
-          <Reveal delay={0.1}>
-            <p className="mt-8 font-display text-xl md:text-2xl text-mountain-600 italic max-w-3xl leading-snug">
-              {THREE_MONTH.stepsNote}
-            </p>
-          </Reveal>
         </div>
+
+        {/* ──────────────────────────── what's included ──────────────────────────── */}
+        <Reveal delay={0.05}>
+          <div className="mt-24 max-w-3xl rounded-2xl bg-gradient-to-br from-dawn-50 to-ivory-50 border border-dawn-200/60 p-8 md:p-10">
+            <div className="flex items-center gap-3 text-dawn-500">
+              <ListChecks className="w-4 h-4" />
+              <h3 className="text-xs uppercase tracking-[0.24em] font-medium">
+                {THREE_MONTH.includedHeading}
+              </h3>
+            </div>
+            <ul className="mt-6 space-y-3">
+              {THREE_MONTH.included.map((item) => (
+                <li
+                  key={item}
+                  className="flex gap-3 text-mountain-700 leading-relaxed"
+                >
+                  <CheckCircle2 className="w-5 h-5 text-dawn-500 mt-0.5 shrink-0" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
 
         {/* ──────────────────────── daily check-ins strip ──────────────────────── */}
         <div className="mt-24">
@@ -206,12 +240,10 @@ export default function ThreeMonthCoaching() {
         <Reveal delay={0.05}>
           <div className="mt-20 rounded-3xl bg-sage-100/60 border border-sage-200 p-8 md:p-12 grid lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5">
-              <div className="flex items-center gap-3 text-sage-400">
-                <HeartHandshake className="w-5 h-5" />
-                <h3 className="text-xs uppercase tracking-[0.24em] font-medium">
-                  {THREE_MONTH.beginHeading}
-                </h3>
-              </div>
+              <HeartHandshake className="w-5 h-5 text-sage-400" />
+              <h3 className="font-display text-3xl md:text-4xl text-mountain-700 mt-4 leading-tight">
+                {THREE_MONTH.beginHeading}
+              </h3>
             </div>
             <p className="lg:col-span-7 text-mountain-700 leading-relaxed text-base md:text-lg">
               {THREE_MONTH.beginBody}

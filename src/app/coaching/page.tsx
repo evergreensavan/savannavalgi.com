@@ -12,7 +12,7 @@ import { THREE_MONTH } from "@/lib/content";
  * including the meta tags.
  *
  *   Header (back to home via logo)
- *   ThreeMonthCoaching (hero → is this you → how it works → check-ins → outcomes → how it begins)
+ *   ThreeMonthCoaching (hero → is this you → why three months → what we work on → included → check-ins → outcomes → how it begins)
  *   FAQ (Q1, Q5, Q8, Q9)
  *   ClosingCta
  *   BookingForm (contact block)
@@ -20,11 +20,11 @@ import { THREE_MONTH } from "@/lib/content";
  */
 
 const TITLE =
-  "3-Month 1:1 Coaching: a clearer mind and a meditation habit that lasts · Savan Navalgi";
+  "3-Month 1:1 Coaching: build a meditation habit that lasts · Savan Navalgi";
 const DESCRIPTION =
-  "Three months of 1:1 conversations and daily accountability. Sort out what's on your mind and build a meditation habit you can keep on your own. Begins with a Clarity Call.";
+  "Three months to build a daily meditation habit that survives a busy life, and clear what's been clouding your mind along the way. 1:1, personalised, with daily support. Begins with a Clarity Call.";
 const OG_DESCRIPTION =
-  "12 one-to-one sessions · daily accountability · a meditation habit that's yours.";
+  "Three months. One daily habit. A clearer mind. 1:1 with Savan Navalgi.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

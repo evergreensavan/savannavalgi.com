@@ -304,8 +304,9 @@ export const CLARITY_CALL = {
 export const THREE_MONTH = {
   eyebrow: "After a Clarity Call",
   heading: "3-Month 1:1 Coaching",
-  accent: "A clearer mind, and a daily sit you can keep.",
-  hook: "12 one-to-one sessions · daily accountability · begins with a Clarity Call",
+  accent:
+    "Three months to build a meditation habit that stays, and a clearer mind to go with it.",
+  hook: "1:1 · personalised to your routine · daily support",
 
   ctaPrimary: "Start with a Clarity Call",
   ctaPrimaryHref: "/clarity-call",
@@ -314,44 +315,74 @@ export const THREE_MONTH = {
 
   isThisYouHeading: "Is this you?",
   isThisYou: [
-    "One conversation helped, and you know there's more underneath.",
-    "You tried meditating, or did a course, and it faded when work got busy.",
-    "The same thoughts about work, relationships or the future keep returning.",
-    "You want to steady yourself without depending on anyone.",
+    "You've tried to meditate. It lasted a week, maybe a month.",
+    "You did a course once, felt the difference, and then work took over.",
+    'You tell yourself "I\'m just not disciplined" or "my mind is too restless for this".',
+    "There are things you've been avoiding thinking about, and they're getting louder.",
+    "You need life to keep working while you sort all this out.",
   ],
 
-  stepsHeading: "How it works",
+  whyHeading: "Why three months",
+  whyBody:
+    "A habit doesn't form in a weekend, and neither does trust in your own mind. Three months is long enough for a daily sit to stop being something you have to remember, and for the thoughts underneath to come up and get looked at. I've sat every day for eight years. The first three months were the hardest part. You shouldn't have to do them alone.",
+
+  stepsHeading: "What we work on",
   steps: [
     {
       n: "01",
-      title: "12 one-to-one sessions.",
-      body: "About once a week, on video. No curriculum. We start from what's going on for you that week.",
+      title: "A daily sit that fits your life.",
+      body: "We find the time of day that actually works for you, based on your routine, your energy and how your mind works. We start small and grow it.",
     },
     {
       n: "02",
-      title: "A meditation habit built around you.",
-      body: "We start small, sometimes one minute a day, and build on what you'll actually keep doing. I share what has worked for me over eight years. I don't teach a technique.",
+      title: "The doubts every beginner hits.",
+      body: '"Am I doing it right?" "Why is it getting harder?" "I missed three days, is it over?" You bring them, we clear them, using what I\'ve learned over eight years. I don\'t teach a technique.',
     },
     {
       n: "03",
-      title: "Daily accountability on WhatsApp.",
-      body: "A small group where you post your sit each day. Showing up is easier when someone notices.",
+      title: "The beliefs keeping you stuck.",
+      body: '"I\'m not a disciplined person." "I can\'t sit still." "It\'s too late to change." We look at where they came from and whether they\'re still true.',
+    },
+    {
+      n: "04",
+      title: "The unclear corners.",
+      body: "The decision you keep postponing. The feeling you can't name. We bring them into the open, one at a time, until you can see them clearly.",
+    },
+    {
+      n: "05",
+      title: "Room to say what you feel.",
+      body: "Whatever comes up while the habit is building, there's a place to say it and be heard, so your work and home life keep running.",
+    },
+    {
+      n: "06",
+      title: "Becoming someone who meditates.",
+      body: "By the end, sitting isn't a task on your list. It's part of who you are, and your relationship with it is a good one.",
     },
   ],
-  stepsNote: "The aim is that after three months you don't need me.",
+
+  includedHeading: "What's included",
+  included: [
+    "12 one-to-one sessions on video",
+    "A daily WhatsApp accountability group",
+    "Direct WhatsApp support from me between sessions",
+    "A weekly review, where we adjust the plan to how your week actually went",
+    "A monthly review of what has shifted and what comes next",
+    "A habit plan built around your routine, not a template",
+  ],
 
   checkinsHeading: "What the daily check-ins look like",
 
-  outcomesHeading: "You leave with",
+  outcomesHeading: "Where you'll be after three months",
   outcomes: [
-    "A daily sit you can keep going on your own",
-    "Thoughts that run you less",
+    "A daily sit you keep going on your own",
+    "Fewer thoughts running the show",
     "Decisions made, instead of circled",
+    "A way to steady yourself that doesn't depend on me",
   ],
   outcomesNote:
-    "I can't promise a result. I can promise I'll show up fully for all twelve sessions.",
+    "I can't promise a result. I can promise I'll show up fully for all three months.",
 
-  beginHeading: "How it begins",
+  beginHeading: "It begins with a Clarity Call",
   beginBody:
     "Every three-month journey starts with one Clarity Call. That hour tells us both whether going further makes sense. If it does, I'll explain how it works and what it costs. If it doesn't, you still leave with a clearer head.",
 
@@ -399,9 +430,9 @@ export const OFFERINGS = [
     id: "deep-coaching-3m",
     badge: "Deepest work",
     name: "3-Month 1:1 Coaching",
-    tagline: "Real change. Real rhythm. Real you.",
+    tagline: "A daily sit you can keep. A clearer mind.",
     description:
-      "Three months of 1:1 conversations and daily accountability. You sort out what's on your mind and build a meditation habit you can keep on your own.",
+      "Three months to build a meditation habit that stays. We fit a daily sit into your real routine, clear the doubts and beliefs that stopped you before, and bring clarity to what's been clouding your mind.",
     duration: "3 months · 12 one-to-one sessions",
     price: "After a Clarity Call",
     priceSub: "Begins with a Clarity Call",
@@ -409,10 +440,10 @@ export const OFFERINGS = [
     availability: "",
     features: [
       "12 one-to-one sessions",
-      "Personal, real, no-script coaching",
-      "A daily meditation habit that fits your life",
-      "Awareness-led, action-oriented",
       "A daily WhatsApp accountability group",
+      "Direct WhatsApp support from me",
+      "Weekly and monthly reviews",
+      "A habit plan built around your routine",
       "Begins with a Clarity Call",
     ],
     ctaLabel: "Start with a Clarity Call",
@@ -800,7 +831,7 @@ export const FAQ: Array<{ id: string; q: string; a: string }> = [
   {
     id: "q9",
     q: "What is the 3-month program?",
-    a: "Twelve one-to-one sessions, a daily WhatsApp check-in group, and a meditation habit built around your life. It always begins with a Clarity Call. If it looks like a fit, I'll explain the details on the call.",
+    a: "Three months to build a daily meditation habit that lasts, and to clear what's been clouding your mind along the way. You get twelve one-to-one sessions, a daily WhatsApp check-in group, direct support from me between sessions, and weekly and monthly reviews. The plan is built around your routine. It always begins with a Clarity Call.",
   },
   {
     id: "q10",
