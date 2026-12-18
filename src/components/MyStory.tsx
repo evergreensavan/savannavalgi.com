@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import Reveal from "./Reveal";
 import InlineVideo from "./InlineVideo";
 import { STORY } from "@/lib/content";
+import { trackReadFullStory } from "@/lib/analytics";
 
 /**
  * Indexes (in STORY.beats) used for the condensed homepage view. The full

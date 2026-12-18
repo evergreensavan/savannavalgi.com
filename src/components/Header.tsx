@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ExternalLink, ArrowRight } from "lucide-react";
 import { SITE } from "@/lib/content";
+import { trackWhatsappClick, type OfferingKey } from "@/lib/analytics";
 
 /**
  * Nav link shape.
@@ -92,7 +93,7 @@ const ROUTE_CTAS: Record<string, HeaderCta> = {
   // the CTA matches the page's own primary action.
   "/spaces": {
     label: "Join the WhatsApp community",
-    href: "https://chat.whatsapp.com/Jn5qbcAzRVeHhQGVwoeh4s",
+    href: "https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv",
     external: true,
   },
 };

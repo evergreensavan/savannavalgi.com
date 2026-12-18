@@ -2,6 +2,7 @@
 
 import Reveal from "./Reveal";
 import { LEVEL_UP } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 import {
   Sparkles,
   Moon,

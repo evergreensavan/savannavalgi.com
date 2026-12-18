@@ -3,6 +3,12 @@
 import { Check, Sparkles, ArrowUpRight } from "lucide-react";
 import Reveal from "./Reveal";
 import { OFFERINGS } from "@/lib/content";
+import {
+  trackWhatsappClick,
+  trackInstagramClick,
+  trackOfferingExplored,
+  type OfferingKey,
+} from "@/lib/analytics";
 
 export default function Offerings() {
   return (

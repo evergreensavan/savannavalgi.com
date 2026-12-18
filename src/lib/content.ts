@@ -22,9 +22,9 @@ export const SITE = {
   // Calendly placeholder — update with your real link.
   calendlyUrl: "https://calendly.com/your-handle/clarity-call",
   // The Insta CTA: DM "CLARITY" to book a Clarity Call.
-  instagramHandle: "@savannavalgi",
+  instagramHandle: "@sitwithsavan",
   instagramName: "savan navalgi",
-  instagramUrl: "https://www.instagram.com/savannavalgi/",
+  instagramUrl: "https://www.instagram.com/sitwithsavan/",
   instagramBio:
     "Vipassana practitioner · Awareness coach\nI hold space for clarity, not certainty.\nDM \"CLARITY\" to book →",
   whatsappNumber: "8762352136",
@@ -397,7 +397,7 @@ export const CLARITY_CALL = {
   ctaPrimaryHref:
     "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20book%20a%20Clarity%20Call.",
   ctaSecondary: 'Or DM "CLARITY" on Instagram',
-  ctaSecondaryHref: "https://www.instagram.com/savannavalgi/",
+  ctaSecondaryHref: "https://www.instagram.com/sitwithsavan/",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -506,7 +506,7 @@ export const THREE_MONTH = {
   ctaPrimaryHref:
     "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20apply%20for%20the%203-month%201%3A1%20discovery%20call.",
   ctaSecondary: "Or DM me on Instagram",
-  ctaSecondaryHref: "https://www.instagram.com/savannavalgi/",
+  ctaSecondaryHref: "https://www.instagram.com/sitwithsavan/",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -761,14 +761,14 @@ export const SPACES = {
   accent: "(separate from my coaching — small ticketed gatherings I host)",
   body: "Some of how I think about people doesn't fit inside a 1:1 call. So I host gatherings — small, well-held rooms where strangers slow down, drop the script, and connect honestly. These are not coaching products and they're not free — they're ticketed community events I run on the side (small ticket prices to cover the venue, tea, and logistics). They're also how I practise creating spaces, and where a lot of my way of seeing comes from.",
   notice:
-    "Want to be at the next one? The fastest way is to join the WhatsApp community — that's where new event dates, venues, and ticket links land first. You can also follow @savannavalgi if you'd rather catch them on the feed.",
+    "Want to be at the next one? The fastest way is to join the WhatsApp community — that's where new event dates, venues, and ticket links land first. You can also follow @sitwithsavan if you'd rather catch them on the feed.",
   // Primary CTA — WhatsApp community group where Savan announces every new
   // Open Mic / Human Connections / Trek & Connect gathering with ticket info.
   communityLabel: "Join the WhatsApp community",
-  communityHref: "https://chat.whatsapp.com/Jn5qbcAzRVeHhQGVwoeh4s",
+  communityHref: "https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv",
   // Secondary CTA — kept around for people who'd rather DM than join a group.
   ctaLabel: "DM me on Instagram",
-  ctaHref: "https://www.instagram.com/savannavalgi/",
+  ctaHref: "https://www.instagram.com/sitwithsavan/",
   items: [
     {
       id: "open-mic",
@@ -1060,11 +1060,11 @@ export const FAQ = [
   },
   {
     q: "How do I actually book?",
-    a: 'The fastest way is WhatsApp — message me at +91 87623 52136 and tell me what you\'re here for (Clarity Call, 21-Day Level Up, or 3-month 1:1). I read every message personally. You can also DM "CLARITY" / "LEVEL UP" on Instagram @savannavalgi if that\'s more your style.',
+    a: 'The fastest way is WhatsApp — message me at +91 87623 52136 and tell me what you\'re here for (Clarity Call, 21-Day Level Up, or 3-month 1:1). I read every message personally. You can also DM "CLARITY" / "LEVEL UP" on Instagram @sitwithsavan if that\'s more your style.',
   },
   {
     q: "How do I find out about your Open Mic, Human Connections, or Trek & Connect events?",
-    a: "These are ticketed community events I host on the side — separate from coaching. The fastest way to stay in the loop is the WhatsApp community: https://chat.whatsapp.com/Jn5qbcAzRVeHhQGVwoeh4s — every new event drops there first with date, venue, and ticket link. You can also follow @savannavalgi on Instagram for a slower trickle.",
+    a: "These are ticketed community events I host on the side — separate from coaching. The fastest way to stay in the loop is the WhatsApp community: https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv — every new event drops there first with date, venue, and ticket link. You can also follow @sitwithsavan on Instagram for a slower trickle.",
   },
   {
     q: "What's your reschedule / cancellation policy?",
@@ -1079,7 +1079,7 @@ export const FAQ = [
 /**
  * INSTAGRAM_POSTS — the "On Instagram" teaser grid.
  *
- * Each entry is a real post from @savannavalgi: the cover photo is
+ * Each entry is a real post from @sitwithsavan: the cover photo is
  * downloaded locally (under /public/photos/instagram) so the grid loads
  * fast and doesn't depend on Instagram's CDN, and the `href` links
  * directly to the post on Instagram so visitors can like / comment /

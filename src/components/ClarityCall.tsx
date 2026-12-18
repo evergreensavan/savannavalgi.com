@@ -2,6 +2,7 @@
 
 import Reveal from "./Reveal";
 import { CLARITY_CALL } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 import {
   Sparkles,
   MessageCircle,

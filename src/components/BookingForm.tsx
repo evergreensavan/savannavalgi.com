@@ -10,6 +10,11 @@ import {
 } from "lucide-react";
 import Reveal from "./Reveal";
 import { SITE } from "@/lib/content";
+import {
+  trackWhatsappClick,
+  trackInstagramClick,
+  type OfferingKey,
+} from "@/lib/analytics";
 
 /**
  * Direct-contact section. No form. No "send into the void."
@@ -58,6 +63,12 @@ export default function BookingForm() {
                 href={SITE.whatsappUrlGeneral}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() =>
+                  trackWhatsappClick({
+                    location: "booking_form",
+                    offering: "general",
+                  })
+                }
                 className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe57] text-white px-8 py-4 text-base tracking-wide transition-all duration-300 hover:-translate-y-0.5 shadow-soft"
               >
                 <MessageCircle className="w-5 h-5" />
@@ -79,18 +90,21 @@ export default function BookingForm() {
               tag="Clarity Call"
               text="Book a 1:1"
               href={SITE.whatsappUrlClarity}
+              offering="clarity_call"
             />
             <IntentCard
               icon={<CalendarClock className="w-4 h-4" />}
               tag="21-Day Level Up"
               text="Join June 1 cohort"
               href={"https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20join%20the%20June%201%20Level%20Up%20cohort."}
+              offering="level_up"
             />
             <IntentCard
               icon={<Mountain className="w-4 h-4" />}
               tag="3-Month 1:1"
               text="Tell me what's pulling you here"
               href={SITE.whatsappUrlDiscovery}
+              offering="coaching"
             />
           </div>
         </Reveal>
@@ -105,6 +119,12 @@ export default function BookingForm() {
               href={SITE.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() =>
+                trackInstagramClick({
+                  location: "booking_form",
+                  account: "sitwithsavan",
+                })
+              }
               className="mt-3 inline-flex items-center gap-2 text-mountain-700 hover:text-dawn-500 transition-colors"
             >
               <Instagram className="w-4 h-4" />
@@ -123,17 +143,22 @@ function IntentCard({
   tag,
   text,
   href,
+  offering,
 }: {
   icon: React.ReactNode;
   tag: string;
   text: string;
   href: string;
+  offering: OfferingKey;
 }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() =>
+        trackWhatsappClick({ location: "booking_form", offering })
+      }
       className="group rounded-2xl bg-ivory border border-mountain-100 hover:border-dawn-300 p-5 flex flex-col gap-2 transition-all duration-300 hover:shadow-soft"
     >
       <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-dawn-500 font-medium">

@@ -5,6 +5,7 @@ import { Plus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Reveal from "./Reveal";
 import { FAQ as FAQS, SITE } from "@/lib/content";
+import { trackWhatsappClick } from "@/lib/analytics";
 
 /**
  * Render a string with any embedded http(s) URLs converted into clickable

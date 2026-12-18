@@ -120,7 +120,6 @@ const personJsonLd = {
     addressCountry: "IN",
   },
   sameAs: [
-    "https://www.instagram.com/savannavalgi/",
     "https://www.instagram.com/sitwithsavan/",
   ],
   knowsAbout: [

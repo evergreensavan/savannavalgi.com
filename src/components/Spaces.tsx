@@ -2,6 +2,7 @@
 
 import Reveal from "./Reveal";
 import { SPACES, IMAGES } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 import {
   Mic,
   Users,

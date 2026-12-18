@@ -4,6 +4,7 @@ import { ExternalLink, ChevronRight } from "lucide-react";
 import Reveal from "./Reveal";
 import InlineVideo from "./InlineVideo";
 import { VIDEO_TESTIMONIALS, SITE } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 
 /**
  * VideoTestimonials — "In their own voice."
@@ -155,12 +156,12 @@ export default function VideoTestimonials() {
 
         <Reveal className="text-center mt-6" delay={0.12}>
           <a
-            href="https://www.instagram.com/savannavalgi/"
+            href={SITE.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.24em] text-mountain-100/55 hover:text-dawn-300 transition-colors"
           >
-            More on Instagram · @savannavalgi
+            More on Instagram · {SITE.instagramHandle}
             <ExternalLink className="w-3 h-3" aria-hidden />
           </a>
         </Reveal>

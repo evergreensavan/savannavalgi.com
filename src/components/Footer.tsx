@@ -2,6 +2,7 @@
 
 import { Instagram, MessageCircle } from "lucide-react";
 import { SITE } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 
 export default function Footer() {
   const year = new Date().getFullYear();

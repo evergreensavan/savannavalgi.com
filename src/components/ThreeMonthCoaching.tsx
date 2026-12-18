@@ -2,6 +2,7 @@
 
 import Reveal from "./Reveal";
 import { THREE_MONTH } from "@/lib/content";
+import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 import {
   Mountain,
   CalendarClock,
