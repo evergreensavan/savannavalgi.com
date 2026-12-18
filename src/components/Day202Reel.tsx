@@ -2,7 +2,6 @@
 
 import { ExternalLink, Instagram } from "lucide-react";
 import Reveal from "./Reveal";
-import InstagramEmbed from "./InstagramEmbed";
 import { DAY_202_REEL } from "@/lib/content";
 
 export default function Day202Reel() {
@@ -19,24 +18,24 @@ export default function Day202Reel() {
         </Reveal>
 
         <Reveal delay={0.08}>
-          {DAY_202_REEL.reelUrl ? (
-            <div className="mt-10 flex justify-center">
-              <InstagramEmbed url={DAY_202_REEL.reelUrl} />
-            </div>
-          ) : (
-            <a
-              href={DAY_202_REEL.linkHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-10 mx-auto flex max-w-sm aspect-[4/5] flex-col items-center justify-center gap-3 rounded-2xl border border-mountain-100 bg-gradient-to-br from-mountain-50 to-dawn-50 text-mountain-600 shadow-soft hover:border-dawn-300 transition-colors"
-            >
-              <Instagram className="w-8 h-8 text-dawn-500" aria-hidden />
-              <span className="font-display text-xl">Day 202</span>
-              <span className="text-[11px] uppercase tracking-[0.22em] text-mountain-500">
-                Watch on Instagram
-              </span>
-            </a>
-          )}
+          <a
+            href={DAY_202_REEL.reelUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Watch the Day 202 Reel on Instagram"
+            className="group relative mt-10 mx-auto block w-full max-w-xs aspect-[9/16] overflow-hidden rounded-2xl border border-mountain-100 bg-mountain-800 shadow-soft"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={DAY_202_REEL.posterSrc}
+              alt={DAY_202_REEL.posterAlt}
+              loading="lazy"
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <span className="absolute top-3 right-3 w-8 h-8 rounded-full bg-ivory/85 backdrop-blur-sm grid place-items-center">
+              <Instagram className="w-4 h-4 text-mountain-700" aria-hidden />
+            </span>
+          </a>
         </Reveal>
 
         <Reveal delay={0.12}>

@@ -865,9 +865,11 @@ export const DAY_202_REEL = {
   eyebrow: "From @sitwithsavan",
   heading:
     "I'm not a guru. I'm an engineer who has sat 2 hours every day, and I'm sharing what I actually see.",
-  // Pinned "Day 202" Reel on @sitwithsavan. Until the URL is supplied the
-  // block links to the profile instead of embedding the Reel.
-  reelUrl: null as string | null,
+  // A poster rather than Instagram's embed, because the embed shows like counts.
+  reelUrl: "https://www.instagram.com/reel/DgU1VHGBZ-R/",
+  posterSrc: "/photos/instagram/day-202-reel.jpg",
+  posterAlt:
+    "Day 202 of a 2-hour Vipassana sit: Savan sitting cross-legged on a cushion beside a laptop timer reading 02:00:18",
   linkLabel: "Watch the daily sits on @sitwithsavan",
   linkHref: SITE.instagramUrl,
 };
