@@ -83,7 +83,7 @@ export default function Footer() {
           </ul>
 
           <a
-            href={SITE.instagramUrl}
+            href={SITE.instagramDmUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex mt-7 items-center justify-center rounded-full bg-dawn-500 hover:bg-dawn-400 text-ivory px-5 py-2.5 text-sm transition-colors"

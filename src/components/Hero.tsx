@@ -99,7 +99,7 @@ export default function Hero() {
               />
             </a>
             <a
-              href={SITE.instagramUrl}
+              href={SITE.instagramDmUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 text-sm text-mountain-600 hover:text-dawn-500 transition-colors"

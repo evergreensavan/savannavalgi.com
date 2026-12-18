@@ -23,7 +23,10 @@ export const SITE = {
   calendlyUrl: "https://calendly.com/your-handle/clarity-call",
   // The Insta CTA: DM "CLARITY" to book a Clarity Call.
   instagramHandle: "@sitwithsavan",
+  // Profile page — for "follow" / "see more" links.
   instagramUrl: "https://www.instagram.com/sitwithsavan/",
+  // Opens the DM chat — for "DM CLARITY" buttons only.
+  instagramDmUrl: "https://www.instagram.com/m/sitwithsavan/",
   // The number lives only inside wa.me links; never render it as visible text.
   whatsappUrl: "https://wa.me/918762352136",
   whatsappUrlClarity:
@@ -240,7 +243,7 @@ export const CLARITY_CALL = {
   ctaPrimary: "Book on WhatsApp",
   ctaPrimaryHref: SITE.whatsappUrlClarity,
   ctaSecondary: 'or DM "CLARITY" on Instagram',
-  ctaSecondaryHref: SITE.instagramUrl,
+  ctaSecondaryHref: SITE.instagramDmUrl,
 
   isThisYouHeading: "Is this you?",
   isThisYou: [
@@ -311,7 +314,7 @@ export const THREE_MONTH = {
   ctaPrimary: "Start with a Clarity Call",
   ctaPrimaryHref: "/clarity-call",
   ctaSecondary: 'or DM "CLARITY" to @sitwithsavan',
-  ctaSecondaryHref: SITE.instagramUrl,
+  ctaSecondaryHref: SITE.instagramDmUrl,
 
   isThisYouHeading: "Is this you?",
   isThisYou: [
@@ -419,7 +422,7 @@ export const OFFERINGS = [
     ctaLabel: "Book on WhatsApp",
     ctaHref: SITE.whatsappUrlClarity,
     instagramCtaLabel: 'or DM "CLARITY" on Instagram',
-    instagramCtaHref: SITE.instagramUrl,
+    instagramCtaHref: SITE.instagramDmUrl,
     secondaryCtaLabel: "Read what's inside →",
     secondaryCtaHref: "/clarity-call",
     highlighted: true,

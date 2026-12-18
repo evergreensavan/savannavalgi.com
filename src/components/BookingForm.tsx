@@ -119,7 +119,7 @@ export default function BookingForm() {
         <Reveal delay={0.18}>
           <div className="mt-10 text-center">
             <a
-              href={SITE.instagramUrl}
+              href={SITE.instagramDmUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() =>
