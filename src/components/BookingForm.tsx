@@ -5,7 +5,6 @@ import {
   Instagram,
   ArrowUpRight,
   Sparkles,
-  CalendarClock,
   Mountain,
 } from "lucide-react";
 import Reveal from "./Reveal";
@@ -38,7 +37,7 @@ export default function BookingForm() {
             </span>
           </h2>
           <p className="mt-5 text-mountain-600 text-center max-w-2xl mx-auto leading-relaxed">
-            Send me a message — even one line. Tell me what&apos;s pulling you here, and I&apos;ll personally reply with the next step (a Clarity Call slot, a discovery call, or just a heads-up when the next 21-Day cohort opens).
+            Send me a message — even one line. Tell me what&apos;s pulling you here, and I&apos;ll personally reply with the next step (usually a couple of Clarity Call slots).
           </p>
         </Reveal>
 
@@ -54,7 +53,7 @@ export default function BookingForm() {
                 <MessageCircle className="w-6 h-6 text-white" />
               </div>
               <p className="text-xs uppercase tracking-[0.24em] text-dawn-200 font-medium">
-                WhatsApp · {SITE.whatsappDisplay}
+                WhatsApp
               </p>
               <h3 className="font-display text-3xl md:text-4xl mt-3 leading-tight max-w-xl">
                 Send me a message — I read every one.
@@ -78,13 +77,27 @@ export default function BookingForm() {
               <p className="mt-4 text-xs text-ivory/60 italic">
                 Reply usually within 24 hours · India time zone
               </p>
+              <a
+                href={SITE.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackInstagramClick({
+                    location: "booking_form",
+                    account: "sitwithsavan",
+                  })
+                }
+                className="mt-5 text-sm text-ivory/85 hover:text-dawn-200 underline underline-offset-4 decoration-ivory/30 transition-colors"
+              >
+                Not ready to talk yet? Follow the daily sit on {SITE.instagramHandle}.
+              </a>
             </div>
           </div>
         </Reveal>
 
-        {/* Three intent shortcuts */}
+        {/* Intent shortcuts */}
         <Reveal delay={0.12}>
-          <div className="mt-10 grid sm:grid-cols-3 gap-4">
+          <div className="mt-10 grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
             <IntentCard
               icon={<Sparkles className="w-4 h-4" />}
               tag="Clarity Call"
@@ -93,17 +106,10 @@ export default function BookingForm() {
               offering="clarity_call"
             />
             <IntentCard
-              icon={<CalendarClock className="w-4 h-4" />}
-              tag="21-Day Level Up"
-              text="Join June 1 cohort"
-              href={"https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20join%20the%20June%201%20Level%20Up%20cohort."}
-              offering="level_up"
-            />
-            <IntentCard
               icon={<Mountain className="w-4 h-4" />}
               tag="3-Month 1:1"
-              text="Tell me what's pulling you here"
-              href={SITE.whatsappUrlDiscovery}
+              text="Starts with a Clarity Call"
+              href="/clarity-call"
               offering="coaching"
             />
           </div>
@@ -112,9 +118,6 @@ export default function BookingForm() {
         {/* Instagram fallback */}
         <Reveal delay={0.18}>
           <div className="mt-10 text-center">
-            <p className="text-sm text-mountain-500">
-              Or find me on Instagram —
-            </p>
             <a
               href={SITE.instagramUrl}
               target="_blank"
@@ -125,10 +128,10 @@ export default function BookingForm() {
                   account: "sitwithsavan",
                 })
               }
-              className="mt-3 inline-flex items-center gap-2 text-mountain-700 hover:text-dawn-500 transition-colors"
+              className="inline-flex items-center gap-2 text-mountain-700 hover:text-dawn-500 transition-colors"
             >
               <Instagram className="w-4 h-4" />
-              {SITE.instagramHandle}
+              Or DM &ldquo;CLARITY&rdquo; on Instagram · {SITE.instagramHandle}
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
           </div>
@@ -151,13 +154,16 @@ function IntentCard({
   href: string;
   offering: OfferingKey;
 }) {
+  const external = href.startsWith("http");
   return (
     <a
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={() =>
-        trackWhatsappClick({ location: "booking_form", offering })
+      target={external ? "_blank" : undefined}
+      rel={external ? "noopener noreferrer" : undefined}
+      onClick={
+        external
+          ? () => trackWhatsappClick({ location: "booking_form", offering })
+          : undefined
       }
       className="group rounded-2xl bg-ivory border border-mountain-100 hover:border-dawn-300 p-5 flex flex-col gap-2 transition-all duration-300 hover:shadow-soft"
     >
@@ -169,7 +175,7 @@ function IntentCard({
         {text}
       </span>
       <span className="mt-1 inline-flex items-center gap-1.5 text-xs text-mountain-500 group-hover:text-dawn-500 transition-colors">
-        Open WhatsApp
+        {external ? "Open WhatsApp" : "See the Clarity Call"}
         <ArrowUpRight className="w-3 h-3" />
       </span>
     </a>

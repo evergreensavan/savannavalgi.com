@@ -7,8 +7,8 @@ const SITE_URL = "https://savannavalgi.com";
  * to Google Search Console so Google knows what to crawl.
  *
  * Mix of:
- *  - The apex (homepage) and dedicated routes (/clarity-call, /level-up)
- *    — these are real pages and the highest-priority targets for SEO.
+ *  - The apex (homepage) and dedicated routes (/clarity-call, /coaching,
+ *    /story) — these are real pages and the highest-priority targets for SEO.
  *  - In-page anchors on the homepage (#story, #offerings, etc.) so search
  *    results can deep-link into specific sections of the long-scroll
  *    homepage.
@@ -20,10 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Real pages — highest priority for crawl + ranking.
     { path: "", priority: 1.0 },
     { path: "clarity-call", priority: 0.95 },
-    { path: "level-up", priority: 0.9 },
     { path: "coaching", priority: 0.95 },
     { path: "story", priority: 0.85 },
-    { path: "spaces", priority: 0.75 },
     // Homepage anchors — let search results deep-link into sections.
     { path: "#offerings", priority: 0.9 },
     { path: "#testimonials", priority: 0.85 },

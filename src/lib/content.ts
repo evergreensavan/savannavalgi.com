@@ -15,24 +15,17 @@ export const SITE = {
   hero: "I'm not a teacher.",
   heroAccent: "I hold space.",
   subtitle:
-    "Vipassana practitioner of 7 years, engineer by trade, awareness coach. I sit alongside people who feel stuck or overthinking — and together we find your next clear step.",
+    "Vipassana practitioner of 8 years, engineer by trade, clarity coach. I sit alongside people who feel stuck or overthinking — and together we find your next clear step.",
   location: "Online · 1:1 · Worldwide",
-  yearsPractice: "7+",
+  yearsPractice: "8",
   yearsCoached: "6+",
   // Calendly placeholder — update with your real link.
   calendlyUrl: "https://calendly.com/your-handle/clarity-call",
   // The Insta CTA: DM "CLARITY" to book a Clarity Call.
   instagramHandle: "@sitwithsavan",
-  instagramName: "savan navalgi",
   instagramUrl: "https://www.instagram.com/sitwithsavan/",
-  instagramBio:
-    "Vipassana practitioner · Awareness coach\nI hold space for clarity, not certainty.\nDM \"CLARITY\" to book →",
-  whatsappNumber: "8762352136",
-  whatsappDisplay: "+91 87623 52136",
-  // wa.me/<intl number, no +> opens WhatsApp directly with optional prefilled text.
+  // The number lives only inside wa.me links; never render it as visible text.
   whatsappUrl: "https://wa.me/918762352136",
-  whatsappUrlDiscovery:
-    "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20apply%20for%20the%203-month%201%3A1%20discovery%20call.",
   whatsappUrlClarity:
     "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20book%20a%20Clarity%20Call.",
   whatsappUrlGeneral:
@@ -44,7 +37,7 @@ export const SITE = {
   practiceInstagramName: "sit with savan",
   practiceInstagramUrl: "https://www.instagram.com/sitwithsavan/",
   practiceInstagramBio:
-    "Daily 2-hour Vipassana sits, fast-tracked.\nNo edits. No commentary. Just the practice.",
+    "Engineer turned clarity coach for overthinkers. 8 yrs Vipassana. Not a teacher. Just a listener. DM \"clarity\" for a 1:1 call.",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -63,8 +56,6 @@ export const SITE = {
  *   /public/photos/savan-stage.jpg        ← speaking / open mic
  *   /public/photos/savan-kurta.jpg        ← warm portrait, namaste vibe
  *   /public/photos/spaces/open-mic.jpg
- *   /public/photos/spaces/human-connections.jpg
- *   /public/photos/spaces/trek-connect.jpg
  */
 export const IMAGES = {
   heroPortrait: "/photos/savan-portrait.jpg",
@@ -73,22 +64,11 @@ export const IMAGES = {
   // Story-arc photos. Beats reference these by path; if a file isn't on
   // disk yet the <img> onError fallback shows a soft gradient instead, so
   // the layout never breaks.
-  storyStage: "/photos/savan-stage.jpg",                       // HPE Storage celebration 2020 (yellow shirt)
+  storyStage: "/photos/savan-stage.jpg",                       // work event, 2020 (yellow shirt)
   storyMeditating: "/photos/savan-meditating.jpg",             // first Vipassana, March 2020
   storySurf: "/photos/savan-surf.jpg",                         // surfing, Mahabalipuram, 2017
-  storySoloTravel: "/photos/savan-solo-travel.jpg",            // Gandikota / Grand Canyon of India, 2017
-  storyKedarkanth: "/photos/savan-kedarkanth.jpg",             // Kedarkantha trek (group, not solo)
   storyKungfu: "/photos/savan-kungfu.jpg",                     // kung fu yellow belt grading
-  storyDevilsCircuit: "/photos/savan-devils-circuit.jpg",      // Devil's Circuit obstacle race, 2019
-  storyKayak: "/photos/savan-kayak.jpg",                       // whitewater kayaking, Kodencherry
-  storyComedyAbhishek: "/photos/savan-comedy-abhishek.jpg",    // with Abhishek Upamanyu, 2020
-  storyComedyBassi: "/photos/savan-comedy-bassi.jpg",          // with Anubhav Singh Bassi, 2019
-
-  spaces: {
-    openMic: "/photos/spaces/open-mic.jpg",
-    humanConnections: "/photos/spaces/human-connections.jpg",
-    trekConnect: "/photos/spaces/trek-connect.jpg",
-  },
+  storyOpenMic: "/photos/spaces/open-mic.jpg",
 };
 
 /**
@@ -106,8 +86,6 @@ export const IMAGES = {
  */
 export const VIDEO_EMBEDS = {
   // The day-100 milestone reel from the after-the-breakup running streak.
-  // Streak is ongoing (160+ days at last update) — the reel itself stays
-  // pinned to the 100-day mark since that's what's filmed in it.
   running100Days: {
     src: "/videos/running-100days.mp4",
     embedUrl: "https://www.instagram.com/reel/DVSus4ik5Cl/embed/",
@@ -160,8 +138,8 @@ export const STORY = {
       images: [
         {
           src: IMAGES.storyStage,
-          alt: "Savan on stage at HPE Storage celebration 2020, yellow shirt and headset mic",
-          caption: "On stage at HPE — looked fine on the outside",
+          alt: "Savan on stage at a work event, yellow shirt and headset mic",
+          caption: "On stage at a work event. Looked fine on the outside.",
         },
       ],
     },
@@ -179,70 +157,6 @@ export const STORY = {
       ],
     },
     {
-      year: "2017 – 2020",
-      title: "Solo trips. Surfing. Mountains. Learning to be alone.",
-      body:
-        "Around the same time I started travelling alone — Karnataka coast for surf, Andhra for the Gandikota canyon. A year of being a beginner on purpose: surfing badly, sleeping in a stranger's couchsurfing home, standing in unfamiliar towns with no plan. Being alone stopped feeling lonely. It became the most useful tutorial in my own company I'd ever taken. Mountains stayed in the rotation too — Kedarkantha and others, in different shapes of company.",
-      images: [
-        {
-          src: IMAGES.storySurf,
-          alt: "Savan with a surfboard on Mahabalipuram beach",
-          caption: "Mahabalipuram — first surf trip, 2017",
-        },
-        {
-          src: IMAGES.storySoloTravel,
-          alt: "Savan with two new friends sitting on rocks above Gandikota canyon",
-          caption: "Gandikota — solo couchsurfing trip, 2017",
-        },
-        {
-          src: IMAGES.storyKedarkanth,
-          alt: "Savan at Kedarkantha peak, snowy Himalayan range behind",
-          caption: "Kedarkantha trek",
-        },
-      ],
-    },
-    {
-      year: "2017 – 2021",
-      title: "Testing my edges — kung fu, obstacles, whitewater",
-      body:
-        "I went looking for the edges of what I thought my body could do. Kung fu — earned my yellow belt. Devil's Circuit — crawled through mud and over walls. Two days of training to earn the eligibility to whitewater-kayak a real river. None of this was content. It was me learning that stress is just unfamiliarity, and unfamiliarity is the one thing you can actually practise.",
-      images: [
-        {
-          src: IMAGES.storyKungfu,
-          alt: "Savan receiving his yellow-belt grading certificate from his kung fu master",
-          caption: "Yellow-belt grading — kung fu",
-        },
-        {
-          src: IMAGES.storyDevilsCircuit,
-          alt: "Savan crawling through an obstacle at Devil's Circuit, Bangalore",
-          caption: "Devil's Circuit, 2019",
-        },
-        {
-          src: IMAGES.storyKayak,
-          alt: "Savan whitewater-kayaking on a river in Kerala",
-          caption: "Kodencherry — first river kayak",
-        },
-      ],
-    },
-    {
-      year: "2020 – 2022",
-      title: "Two years on the open mic",
-      body:
-        "I picked up stand-up. Two years of writing my own jokes, getting on small stages, bombing more than I'd like to admit, getting better. Met a few of my heroes — Abhishek Upamanyu, Anubhav Singh Bassi — at their shows. Comedy taught me what nothing else could: how to put my own honest words in front of strangers and stay standing.",
-      images: [
-        {
-          src: IMAGES.storyComedyAbhishek,
-          alt: "Savan with stand-up comedian Abhishek Upamanyu after a show",
-          caption: "After Abhishek Upamanyu's show, Bangalore — 2020",
-        },
-        {
-          src: IMAGES.storyComedyBassi,
-          alt: "Savan with stand-up comedian Anubhav Singh Bassi after his show",
-          caption: "With Anubhav Singh Bassi — 2019",
-        },
-      ],
-    },
-    {
       year: "All along",
       title: "The mentors who stayed",
       body:
@@ -250,10 +164,28 @@ export const STORY = {
       images: [],
     },
     {
-      year: "After the breakup · still going",
+      year: "2017 – 2022",
+      title: "Practising being a beginner",
+      body:
+        "Alongside the sitting, I kept putting myself where I was new. I travelled alone, surfed badly, slept on a stranger's couch. I earned a yellow belt in kung fu, crawled through mud runs and kayaked a real river. I spent two years on small stand-up stages, bombing more often than I'd like to admit. None of it was content. It taught me that fear is mostly unfamiliarity, and unfamiliarity is something you can practise.",
+      images: [
+        {
+          src: IMAGES.storySurf,
+          alt: "Savan with a surfboard on Mahabalipuram beach",
+          caption: "Mahabalipuram — first surf trip, 2017",
+        },
+        {
+          src: IMAGES.storyKungfu,
+          alt: "Savan receiving his yellow-belt grading certificate from his kung fu master",
+          caption: "Yellow-belt grading — kung fu",
+        },
+      ],
+    },
+    {
+      year: "After the breakup",
       title: "Day 100. Day 160. Still running.",
       body:
-        "When my last relationship ended, I didn't dramatize it. I just started running. Day 100 came and went — that's the milestone in the reel below. I'm still on the streak: 160+ days now, ~70% consistency. Some mornings honest, some mornings just stubborn. Nothing about it is Instagram-tidy. But it's taught me — viscerally, with breath in my throat — that small, daily, ordinary discipline is the kindest form of self-repair.",
+        "When my last relationship ended, I didn't dramatize it. I just started running. Day 100 came and went — that's the milestone in the reel below. I kept it going past day 160, at about 70% consistency. Some mornings honest, some mornings just stubborn. Nothing about it is Instagram-tidy. But it's taught me — viscerally, with breath in my throat — that small, daily, ordinary discipline is the kindest form of self-repair.",
       // Polaroid-style card. Both `src` (MP4) and `embedUrl` (IG iframe) are
       // wired up so the UI layer can pick which player to mount on click.
       video: {
@@ -263,19 +195,19 @@ export const STORY = {
         href: VIDEO_EMBEDS.running100Days.href,
         posterAlt:
           "Savan running by a pool at night, Strava overlay showing 1.41 km at 6:04/km pace",
-        caption: "From the day-100 milestone — the streak's still on.",
+        caption: "From the day-100 milestone.",
       },
     },
     {
       year: "This past year",
       title: "Open mics, on purpose — making rooms for others",
       body:
-        "For the last year I've been hosting open mics — making a small, regular room where people can stand up, be honest, and be heard. It started as fun. It's become a quiet practice in expression: doing the slightly scary thing in public, before you feel ready, just to remind yourself you can.",
+        "For the last year I've been hosting open mics — making a small, regular room where people can stand up, be honest, and be heard. It started as fun.",
       images: [
         {
-          src: IMAGES.spaces.openMic,
+          src: IMAGES.storyOpenMic,
           alt: "Open Mic & Meetup poster — Savan holding a microphone",
-          caption: "Open Mic & Meetup — Servira cafe, Koramangala",
+          caption: "Open Mic & Meetup",
         },
       ],
     },
@@ -283,7 +215,7 @@ export const STORY = {
       year: "Now",
       title: "Practising in public, holding space in private",
       body:
-        "I work from the Co-Active Coaching framework — studied closely, applied with twelve people so far, and reflected on with my own coach. But the real training has been seven years on the cushion, the runs, the surf, the open mics, the solo road. I post raw 2-hour Vipassana sits on @sitwithsavan to keep myself honest about the practice. And in private, I sit with people one-on-one — not as a guru, but as someone who's walked through the noise and learned how to listen at the speed of your actual thoughts.",
+        "The method I follow is Co-Active Coaching. The real training has been eight years on the cushion, and 20+ conversations with people who felt stuck. I post raw 2-hour Vipassana sits on @sitwithsavan to keep myself honest about the practice. And in private, I sit with people one-on-one — not as a guru, but as someone who's walked through the noise and learned how to listen at the speed of your actual thoughts.",
       images: [
         {
           src: IMAGES.heroPortrait,
@@ -296,217 +228,136 @@ export const STORY = {
 };
 
 /* -------------------------------------------------------------------------- */
-/*                            THIS IS NOT THERAPY                             */
-/* -------------------------------------------------------------------------- */
-
-export const NOT_THERAPY = {
-  eyebrow: "Just so we're clear",
-  heading: "This is not therapy.",
-  body: "Therapy heals the past — and that work is sacred. Coaching, the work I do, moves you forward. We don't dig through old wounds. We meet what's alive in you now, clear the noise, and find the next honest step. If you need therapy, I'll happily refer you to one of the brilliant therapists I trust. If you need clarity and motion, you're in the right room.",
-  pills: [
-    { left: "Therapy", arrow: "→", right: "heals the past" },
-    { left: "Coaching", arrow: "→", right: "moves you forward" },
-    { left: "This space", arrow: "→", right: "clarity + action" },
-  ],
-};
-
-/* -------------------------------------------------------------------------- */
 /*                       CLARITY CALL — DEEP DIVE                             */
 /* -------------------------------------------------------------------------- */
 
 export const CLARITY_CALL = {
-  eyebrow: "Inside the room",
+  eyebrow: "Start here",
   heading: "Clarity Call",
-  accent: "Get unstuck. Take action.",
-  hook: "45 minutes · 1:1 · ₹500 · Honest, unhurried",
+  accent: "One honest hour for an overthinking mind.",
+  hook: "60 minutes · 1:1 video call · ₹500",
 
-  // Why this room exists.
-  whyHeading: "Why this exists",
-  whyBody: [
-    "Sometimes your head is loud and the next step is just out of reach. What helps isn't more advice — it's one honest conversation with someone willing to listen at the speed of your actual thoughts.",
-    "That's all this call is. 45 minutes for the noise to settle, and for the next clear step to show up — yours, not mine.",
+  ctaPrimary: "Book on WhatsApp",
+  ctaPrimaryHref: SITE.whatsappUrlClarity,
+  ctaSecondary: 'or DM "CLARITY" on Instagram',
+  ctaSecondaryHref: SITE.instagramUrl,
+
+  isThisYouHeading: "Is this you?",
+  isThisYou: [
+    "Good job. Life looks fine. And you still feel stuck.",
+    "The same decision goes round your head every day.",
+    "You're grateful for what you have, and something still feels off.",
+    "You don't want more advice. You want someone to actually listen.",
   ],
+  isThisYouNote:
+    "I was there too: an engineer who looked sorted and couldn't hear himself think. What helped was someone who listened, and eight years of sitting with my own mind.",
 
-  // The simple rhythm — 4 steps (subsumes old Process).
-  rhythmHeading: "A simple rhythm",
-  rhythmLead: "What actually happens in the 45 minutes:",
-  rhythmSteps: [
+  stepsHeading: "What happens in the hour",
+  steps: [
     {
       n: "01",
-      title: "Talk through your thoughts",
-      body: "You speak the swirl out loud. I listen — without fixing, without rushing, without judgment.",
+      title: "You talk.",
+      body: "Work, a decision, a relationship, the future. Messy is fine.",
     },
     {
       n: "02",
-      title: "Loosen the thought-loops",
-      body: "We separate the real signal from the borrowed worry. The swirl starts to settle.",
+      title: "I listen.",
+      body: "With compassion, without judging, without telling you what to do. I reflect back what I hear, including what you skipped past.",
     },
     {
       n: "03",
-      title: "Understand your reality",
-      body: "We name what's actually true for you, beneath the 'shoulds' and the strategy.",
-    },
-    {
-      n: "04",
-      title: "Prioritize what matters",
-      body: "You leave with a focused direction, and one clear next step that feels right to you.",
+      title: "You find your next step.",
+      body: "Small, specific, yours.",
     },
   ],
 
-  // What you walk away with.
-  outcomeHeading: "What you walk away with",
-  outcomeLead:
-    "No homework you'll resent. No script. Just the kind of clarity that's hard to manufacture alone.",
+  outcomesHeading: "You leave with",
   outcomes: [
-    "A clearer picture of what's actually going on for you",
-    "The mental noise visibly quieter",
-    "One specific next step you can take this week",
+    "A clear picture of what's actually going on",
+    "A quieter head",
+    "One next step you chose yourself",
   ],
 
-  // Pricing / logistics card.
-  detailsHeading: "The details",
-  details: [
-    { label: "Duration", value: "45 minutes" },
-    { label: "Format", value: "1:1 video call" },
-    { label: "Investment", value: "₹500" },
-  ],
-  detailsPunchline:
-    "₹500 is a small, real commitment so we both show up. If it's useful, we can talk about going deeper.",
+  testimonialsHeading: "What people said after",
+  testimonialIds: ["t1", "t2", "t3"] as const,
 
-  // Who it's FOR.
-  forHeading: "This call is for you if",
-  forList: [
-    "Your head is loud and you can't tell what's true.",
-    "You're spinning between options and over-thinking both.",
-    "You're ready to name what's actually going on, out loud.",
+  howToBookHeading: "How to book",
+  howToBook: [
+    'Message me on WhatsApp, or DM "CLARITY" to @sitwithsavan on Instagram.',
+    "I reply personally and ask what's on your mind.",
+    "We fix a time, you pay ₹500, I send the link.",
   ],
 
-  // Who it's NOT for.
-  notForHeading: "This call is not for you if",
-  notForList: [
-    "You want someone to make the decision for you.",
-    "You're looking for therapy — that's deeper, slower work.",
-    "You're not willing to be a little uncomfortable for 45 minutes.",
-  ],
+  faqIds: ["q1", "q2", "q3", "q4", "q10"],
 
-  // Final CTA block.
-  ctaHeading: "Ready for one honest conversation?",
-  ctaBody:
-    "Send a quick WhatsApp message — I'll reply personally with a couple of time slots and we'll lock one in. No forms, no funnel.",
-  ctaPrimary: "Book on WhatsApp",
-  ctaPrimaryHref:
-    "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20book%20a%20Clarity%20Call.",
-  ctaSecondary: 'Or DM "CLARITY" on Instagram',
-  ctaSecondaryHref: "https://www.instagram.com/sitwithsavan/",
+  closingHeading: "Ready to say it out loud?",
+  closingBody: "Send me one line. I'll take it from there.",
 };
 
 /* -------------------------------------------------------------------------- */
 /*                       3-MONTH 1:1 COACHING (deep-dive)                     */
 /* -------------------------------------------------------------------------- */
 /**
- * THREE_MONTH — full content for /coaching.
- *
- * Kept in the same shape as CLARITY_CALL and LEVEL_UP so the three
- * deep-dive components stay visually + structurally siblings.
- *
- * One section is unique to this offering: `discovery` — a softening
- * block that explains the free 30-min fit-call before applying. The
- * 3-month is the highest-stakes commitment on the site, so it needs an
- * explicit "no pitch, just a fit check" moment before the apply CTA.
- *
- * Voice rules followed (matching the rest of the site):
- *   - No guru language ("transformational journey", "unlock your soul").
- *   - No fake scarcity ("only 3 spots ever, apply now").
- *   - Concrete and grounded (12 weeks, 60-min weekly, free first call).
- *   - Honest exits ("if it's a no, we name it kindly").
+ * THREE_MONTH — full content for /coaching. Never show a price for this
+ * program anywhere on the site, including meta tags.
  */
 export const THREE_MONTH = {
-  eyebrow: "The deepest work",
+  eyebrow: "After a Clarity Call",
   heading: "3-Month 1:1 Coaching",
-  accent: "Real change. Real rhythm. Real you.",
-  hook: "12 weeks · weekly 1:1 · By application · Begins with a free 30-min call",
+  accent: "A clearer mind, and a daily sit you can keep.",
+  hook: "12 one-to-one sessions · daily accountability · begins with a Clarity Call",
 
-  whyHeading: "Why this exists",
-  whyBody: [
-    "A Clarity Call is one conversation for one decision. This is for when you sense the shift you need is bigger — your mind-set, your rhythm, the way you meet your own life.",
-    "Three months is long enough for new patterns to actually settle in, and short enough to stay accountable to. We work weekly, in real conversation, until something fundamental moves.",
+  ctaPrimary: "Start with a Clarity Call",
+  ctaPrimaryHref: "/clarity-call",
+  ctaSecondary: 'or DM "CLARITY" to @sitwithsavan',
+  ctaSecondaryHref: SITE.instagramUrl,
+
+  isThisYouHeading: "Is this you?",
+  isThisYou: [
+    "One conversation helped, and you know there's more underneath.",
+    "You tried meditating, or did a course, and it faded when work got busy.",
+    "The same thoughts about work, relationships or the future keep returning.",
+    "You want to steady yourself without depending on anyone.",
   ],
 
-  rhythmHeading: "How three months actually unfolds",
-  rhythmLead:
-    "There's no curriculum. The shape comes from your life. The rhythm stays steady.",
-  rhythmSteps: [
+  stepsHeading: "How it works",
+  steps: [
     {
       n: "01",
-      title: "Weekly 60-min 1:1 session",
-      body: "We meet on video, same slot each week. Honest conversation — no script, no homework you'll resent.",
+      title: "12 one-to-one sessions.",
+      body: "About once a week, on video. No curriculum. We start from what's going on for you that week.",
     },
     {
       n: "02",
-      title: "Between-session WhatsApp",
-      body: "When something stirs mid-week — a hard moment, a clear insight, a stuck loop — message me. I read every one and respond.",
+      title: "A meditation habit built around you.",
+      body: "We start small, sometimes one minute a day, and build on what you'll actually keep doing. I share what has worked for me over eight years. I don't teach a technique.",
     },
     {
       n: "03",
-      title: "Course-correct as we go",
-      body: "Every few weeks we step back: what's actually shifting? What needs a different angle? We adjust together.",
-    },
-    {
-      n: "04",
-      title: "Real shifts, not theory",
-      body: "By month three, you're not 'thinking about' the change. You're living it. The work has moved from your head into how you actually show up.",
+      title: "Daily accountability on WhatsApp.",
+      body: "A small group where you post your sit each day. Showing up is easier when someone notices.",
     },
   ],
+  stepsNote: "The aim is that after three months you don't need me.",
 
-  outcomeHeading: "What you walk away with",
-  outcomeLead:
-    "Not a worksheet. Not a 5-step framework. Real internal shifts you'll carry forward — and the discipline to keep practising on your own.",
+  checkinsHeading: "What the daily check-ins look like",
+
+  outcomesHeading: "You leave with",
   outcomes: [
-    "A clearer relationship with your own mind, in the moment",
-    "Steadier rhythm in the parts of life that matter to you",
-    "The capacity to navigate the next thing without me",
+    "A daily sit you can keep going on your own",
+    "Thoughts that run you less",
+    "Decisions made, instead of circled",
   ],
+  outcomesNote:
+    "I can't promise a result. I can promise I'll show up fully for all twelve sessions.",
 
-  detailsHeading: "The details",
-  details: [
-    { label: "Duration", value: "12 weeks" },
-    { label: "Format", value: "Weekly 60-min 1:1 video" },
-    { label: "Investment", value: "By application" },
-  ],
-  detailsPunchline:
-    "We talk money on the discovery call. The number stays honest — and it stays yours to walk away from.",
+  beginHeading: "How it begins",
+  beginBody:
+    "Every three-month journey starts with one Clarity Call. That hour tells us both whether going further makes sense. If it does, I'll explain how it works and what it costs. If it doesn't, you still leave with a clearer head.",
 
-  // Unique to THREE_MONTH — softens the "apply" step. Free, low-pressure
-  // first call so visitors don't feel they're committing to anything by
-  // reaching out.
-  discoveryHeading: "Begins with a free 30-min discovery call",
-  discoveryBody: [
-    "Before either of us commits, we have one free call to see if this is the right fit. No pitch. No funnel. Just an honest conversation about where you are, what you're carrying, and whether three months with me would actually help.",
-    "If it's a yes, we map the start. If it's a no — for either of us — we name it kindly and move on.",
-  ],
+  faqIds: ["q1", "q5", "q8", "q9"],
 
-  forHeading: "This is for you if",
-  forList: [
-    "You sense the change you need is bigger than one decision.",
-    "You'll show up weekly, even on the weeks you'd rather not.",
-    "You'd rather move slowly and honestly than fast and noisy.",
-  ],
-
-  notForHeading: "This is not for you if",
-  notForList: [
-    "You want someone to hand you a step-by-step plan.",
-    "You're looking for therapy — that's a different, slower kind of work.",
-    "You won't bring real questions, only theoretical ones.",
-  ],
-
-  ctaHeading: "Ready to begin with a discovery call?",
-  ctaBody:
-    "Send a quick WhatsApp message — tell me a sentence about what's pulling you here. I'll reply personally with a couple of free 30-min slots and we'll go from there.",
-  ctaPrimary: "Tell me what's pulling you here",
-  ctaPrimaryHref:
-    "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20apply%20for%20the%203-month%201%3A1%20discovery%20call.",
-  ctaSecondary: "Or DM me on Instagram",
-  ctaSecondaryHref: "https://www.instagram.com/sitwithsavan/",
+  closingHeading: "Start with one conversation.",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -521,59 +372,27 @@ export const OFFERINGS = [
     tagline: "Get unstuck. Take action.",
     description:
       "A 1:1 conversation for when you're feeling stuck, confused or overthinking. We talk through it, settle the swirl, and find your next clear step — together.",
-    duration: "45 minutes · 1:1",
+    duration: "60 minutes · 1:1",
     price: "₹500",
     priceSub: "",
     // Single-line "for whom" — answers the visitor's first scan-question.
     idealFor: "If you're at a fork, circling the same thought, or just need to think out loud with someone unhurried.",
-    availability: "Only 3 slots per week",
+    availability: "",
     features: [
-      "1:1 video session, 45 minutes",
+      "1:1 video session, 60 minutes",
       "A real, unhurried conversation",
       "We talk through your thoughts",
       "We loosen the thought-loops",
       "You walk away with one clear next step",
     ],
     ctaLabel: "Book on WhatsApp",
-    ctaHref:
-      "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20book%20a%20Clarity%20Call.",
+    ctaHref: SITE.whatsappUrlClarity,
+    instagramCtaLabel: 'or DM "CLARITY" on Instagram',
+    instagramCtaHref: SITE.instagramUrl,
     secondaryCtaLabel: "Read what's inside →",
     secondaryCtaHref: "/clarity-call",
     highlighted: true,
     status: "available", // available | coming_soon
-    // TODO: drop your real Clarity Call deck images into public/clarity-call/
-    // and reference them here as ["/clarity-call/01.jpg", ...]
-    images: [],
-  },
-  {
-    id: "level-up-21",
-    badge: "Habits + group",
-    name: "The 21-Day Level Up",
-    tagline: "Build habits that actually stick.",
-    description:
-      "10 people. Daily accountability. Atomic Habits–based. Pick 1–2 habits, show up nightly at 9 PM for a 15-minute honest check-in, and do a weekend deep-dive together. Real commitment, real cohort, real change in 21 days.",
-    duration: "21 days · group cohort",
-    price: "₹3,000",
-    priceSub: "one-time, for the full 21-day cohort",
-    idealFor: "If you've tried building habits alone and want a small group on the same path.",
-    availability: "Next cohort: June 1 · only 10 spots",
-    features: [
-      "Pick 1–2 habits you actually want",
-      "Nightly 9 PM check-in (15 min, group)",
-      "Weekend Atomic Habits deep-dive (1 hr)",
-      "Some weekends — in-person meetups, coffee + walks",
-      "Daily accountability with the cohort",
-      "Direct access to me through the 21 days",
-      "Limited to 10 serious people per cohort",
-    ],
-    ctaLabel: 'Comment "LEVEL UP" on Instagram',
-    // Direct link to the pinned cohort announcement post — opens straight
-    // to the comment thread so people land where they're meant to act.
-    ctaHref: "https://www.instagram.com/p/DVYYYfsE32X/",
-    secondaryCtaLabel: "Read what's inside →",
-    secondaryCtaHref: "/level-up",
-    highlighted: false,
-    status: "available",
     images: [],
   },
   {
@@ -582,23 +401,24 @@ export const OFFERINGS = [
     name: "3-Month 1:1 Coaching",
     tagline: "Real change. Real rhythm. Real you.",
     description:
-      "For people ready for the deep work — a three-month 1:1 coaching container for honest mind-set and lifestyle transformation, rooted in awareness. We sit together every week, in real conversation, until something fundamental shifts.",
-    duration: "3 months · weekly 1:1 sessions",
-    price: "By application",
-    priceSub: "Begins with a free 30-min discovery call",
-    idealFor: "If you're ready for the deep work — mind-set and lifestyle, week after week, until something fundamental shifts.",
-    availability: "I take only 3 clients at a time",
+      "Three months of 1:1 conversations and daily accountability. You sort out what's on your mind and build a meditation habit you can keep on your own.",
+    duration: "3 months · 12 one-to-one sessions",
+    price: "After a Clarity Call",
+    priceSub: "Begins with a Clarity Call",
+    idealFor: "If one conversation helped and you know there's more underneath.",
+    availability: "",
     features: [
-      "Weekly 60-min 1:1 sessions",
+      "12 one-to-one sessions",
       "Personal, real, no-script coaching",
-      "Mind-set + lifestyle transformation",
+      "A daily meditation habit that fits your life",
       "Awareness-led, action-oriented",
-      "WhatsApp support between sessions",
-      "Begins with a free discovery call",
+      "A daily WhatsApp accountability group",
+      "Begins with a Clarity Call",
     ],
-    ctaLabel: "Tell me what's pulling you here",
-    ctaHref:
-      "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20apply%20for%20the%203-month%201%3A1%20discovery%20call.",
+    ctaLabel: "Start with a Clarity Call",
+    ctaHref: "/clarity-call",
+    instagramCtaLabel: "",
+    instagramCtaHref: "",
     secondaryCtaLabel: "Read what's inside →",
     secondaryCtaHref: "/coaching",
     highlighted: false,
@@ -611,22 +431,24 @@ export const OFFERINGS = [
 /*                        THE 21-DAY LEVEL UP — DEEP DIVE                     */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * LEVEL_UP — past-tense archive of a cohort that ran once. Not offered,
+ * priced or dated anywhere, and not linked from the navigation.
+ */
 export const LEVEL_UP = {
-  eyebrow: "Inside the cohort",
-  heading: "The 21-Day Level Up",
-  accent: "Build habits that actually stick.",
-  hook: "10 people · Daily accountability · Atomic Habits–based · Led by Savan",
+  eyebrow: "Archive",
+  heading: "The 21-Day Level Up (a cohort I ran once)",
+  accent: "I ran this habit cohort once. It isn't open right now.",
+  hook: "Daily accountability · Atomic Habits–based · Led by Savan",
 
-  // Why I'm doing this — Savan's first-person note (from the Insta carousel).
-  whyHeading: "Why I'm doing this",
+  whyHeading: "Why I ran it",
   whyBody: [
     "Breakups. Stress. Distractions. Life hits hard in your 20s and 30s.",
-    "After my last breakup, I started running — still on the streak at 160+ days, ~70% consistency. That small, ordinary discipline quietly rebuilt confidence and steadiness from the inside out. Now I want to support 10 people who are serious about doing the same: pick 1–2 habits, show up daily, get them to actually stick.",
+    "After my last breakup, I started running, and kept it going past day 160 at about 70% consistency. That small, ordinary discipline quietly rebuilt confidence and steadiness from the inside out. So I ran one cohort for people who wanted to do the same: pick 1–2 habits, show up daily, and get them to stick.",
   ],
 
-  // Habit menu — pick 1 or 2.
-  habitsHeading: "Habits we can build",
-  habitsLead: "You choose 1–2 habits — yours, not mine.",
+  habitsHeading: "Habits people built",
+  habitsLead: "Each person chose 1–2 habits — theirs, not mine.",
   habits: [
     "Fix sleep timing",
     "Eat clean",
@@ -639,35 +461,33 @@ export const LEVEL_UP = {
     "Any other habit you choose",
   ],
 
-  // What we do every single day for 21 days.
-  dailyHeading: "What we'll do (daily)",
+  dailyHeading: "What we did (daily)",
   dailyLead: "For 21 days, every night at 9 PM:",
   dailySteps: [
     {
       n: "01",
-      label: "Show up at 9 PM",
+      label: "Showed up at 9 PM",
       sub: "15-min honest check-in",
     },
     {
       n: "02",
-      label: "Say what you planned",
-      sub: "your commitment for today",
+      label: "Said what we planned",
+      sub: "the commitment for that day",
     },
     {
       n: "03",
-      label: "Say what you actually did",
+      label: "Said what we actually did",
       sub: "no excuses · just truth",
     },
     {
       n: "04",
-      label: "One thing to improve tomorrow",
-      sub: "a single, honest correction",
+      label: "Named one thing to improve",
+      sub: "a single, honest correction for tomorrow",
     },
   ],
 
-  // Weekend deep-dives.
   weekendHeading: "Weekend structure",
-  weekendLead: "Once a weekend, a 1-hour deep-dive into an Atomic Habits concept:",
+  weekendLead: "Once a weekend, we did a 1-hour deep-dive into an Atomic Habits concept:",
   weekendModules: [
     "Identity-based habits",
     "Habit stacking",
@@ -676,145 +496,17 @@ export const LEVEL_UP = {
     "Tracking & feedback loops",
   ],
 
-  // In-person bonding — informal cohort meetups.
-  // The deep-dive sharpens the practice; this softens the loneliness of
-  // it. Some weekends the cohort gets out together so the streak stops
-  // being a solo grind and starts being something you do with people.
   meetupHeading: "Plus, real meetups",
   meetupLead:
-    "On some weekends we step out together — a coffee, a short walk, a small outing. The cohort meets in person, and the streak gets faces.",
+    "On some weekends we stepped out together — a coffee, a short walk, a small outing. The cohort met in person, and the streak got faces.",
   meetupHighlights: [
-    "Build real bonds with people in the same boat",
-    "Find comrades to walk with — through these 21 days, and beyond",
-    "Watch others showing up too — it strengthens your own commitment",
+    "Real bonds with people in the same boat",
+    "Comrades to walk with — through the 21 days, and beyond",
+    "Watching others show up strengthened everyone's own commitment",
   ],
 
-  // Your commitment.
-  skinHeading: "Your commitment",
-  skinSub: "A small, clear investment — and a serious promise to yourself.",
-  skinTerms: [
-    { label: "One-time fee", value: "₹3,000" },
-    { label: "Cohort size", value: "10 people" },
-    { label: "Container", value: "21 days" },
-  ],
-  skinPunchline:
-    "The fee isn't really the point. The point is showing up — every night, for 21 days, in a small room of people who decided to take their life seriously together.",
-
-  // Cohort vibe.
-  cohortHeading: "The cohort",
-  cohortBody:
-    "10 spots only. Small enough that I see you. Small enough that you can't hide. Big enough to feel a real group pull you forward.",
-
-  // Who it's FOR.
-  forHeading: "This is for you if",
-  forList: [
-    "You set goals — but struggle to stay consistent.",
-    "You know what to do — but don't always do it.",
-    "You're serious about improving your life this year.",
-  ],
-
-  // Who it's NOT for. Be honest.
-  notForHeading: "This is not for you if",
-  notForList: [
-    "You're waiting for motivation to arrive.",
-    "You quit when it gets uncomfortable.",
-    "You're not ready to be accountable.",
-  ],
-
-  // Next upcoming cohort. Update this field when a new batch is announced.
-  nextCohortDate: "June 1",
-  nextCohortLabel: "Next cohort starts",
-
-  // CTA.
-  // Primary path is now WhatsApp (most direct — one message, you're in).
-  // Instagram comment is kept as the secondary path for people who'd
-  // rather act publicly in the IG comments. Body text leads with the
-  // primary action so the visitor isn't asked to choose between two
-  // first steps.
-  ctaHeading: "Ready to level up?",
-  ctaBody:
-    "June 1 cohort — 10 spots, first come first locked. The simplest way is one WhatsApp message — I'll send the joining details and confirm your spot.",
-  ctaPrimary: "Reserve my spot on WhatsApp",
-  ctaPrimaryHref:
-    "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20join%20the%20June%201%20Level%20Up%20cohort.",
-  ctaSecondary: 'Or comment "LEVEL UP" on Instagram',
-  // Direct link to the pinned cohort announcement post — opens straight
-  // to the comment thread so people land where they're meant to act.
-  ctaSecondaryHref: "https://www.instagram.com/p/DVYYYfsE32X/",
-};
-
-/* -------------------------------------------------------------------------- */
-/*               SPACES I CURATE (off-the-cushion gatherings)                 */
-/* -------------------------------------------------------------------------- */
-
-/**
- * These are NOT coaching offerings (those live in OFFERINGS). They are
- * ticketed community gatherings Savan hosts on the side — separate revenue,
- * separate intent. The framing on the page must be honest about both:
- *   - Not part of the coaching work
- *   - Ticketed / paid events (price varies per gathering, shared on DM)
- * The earlier copy said "not paid offerings" which read as "free" — fixed.
- */
-export const SPACES = {
-  eyebrow: "Beyond coaching",
-  heading: "Rooms I make for people",
-  accent: "(separate from my coaching — small ticketed gatherings I host)",
-  body: "Some of how I think about people doesn't fit inside a 1:1 call. So I host gatherings — small, well-held rooms where strangers slow down, drop the script, and connect honestly. These are not coaching products and they're not free — they're ticketed community events I run on the side (small ticket prices to cover the venue, tea, and logistics). They're also how I practise creating spaces, and where a lot of my way of seeing comes from.",
-  notice:
-    "Want to be at the next one? The fastest way is to join the WhatsApp community — that's where new event dates, venues, and ticket links land first. You can also follow @sitwithsavan if you'd rather catch them on the feed.",
-  // Primary CTA — WhatsApp community group where Savan announces every new
-  // Open Mic / Human Connections / Trek & Connect gathering with ticket info.
-  communityLabel: "Join the WhatsApp community",
-  communityHref: "https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv",
-  // Secondary CTA — kept around for people who'd rather DM than join a group.
-  ctaLabel: "DM me on Instagram",
-  ctaHref: "https://www.instagram.com/sitwithsavan/",
-  items: [
-    {
-      id: "open-mic",
-      tag: "Monthly · Bangalore",
-      title: "Open Mic & Meetup",
-      tagline: "Speak your heart, find your tribe.",
-      body: "A small, regular room where people can stand up and be honest — songs, poetry, standup, a story they've been sitting on. Some perform. Some just listen. Everyone leaves feeling more met than when they walked in.",
-      details: [
-        "Hosted across cafés in Bangalore (recently: Servira cafe, Koramangala)",
-        "A gentle warm-up, then the mic opens",
-        "Coffee, jam, and people who actually look up from their phones",
-      ],
-      meta: "Running for a year. Quietly, consistently.",
-      imageKey: "openMic" as const,
-    },
-    {
-      id: "human-connections",
-      tag: "Intimate · 20 spots",
-      title: "Human Connections",
-      tagline: "Play. Move. Express.",
-      body: "An immersive evening to slow down and connect beyond surface-level conversation. We move together to arrive in our bodies, play improv games to drop the awkwardness, share over warm drinks, and end with real, personal stories.",
-      details: [
-        "Move to arrive — gentle contemporary movement to land in the room",
-        "Play to connect — light improv games, laugh, drop the awkwardness",
-        "Sip & Share — small group conversations with real prompts",
-        "Outdoor activity in pairs — a short expedition with your new friend",
-        "Real Stories — personal sharing in the closing circle",
-      ],
-      meta: "Come as strangers. Leave feeling more seen, open, and human.",
-      imageKey: "humanConnections" as const,
-    },
-    {
-      id: "trek-connect",
-      tag: "3 days · Western Ghats",
-      title: "Trek & Connect",
-      tagline: "More than a trek.",
-      body: "A weekend trek (with @bengaluru__trekkers) framed not as a hike but as a space to meet strangers, share stories on the trail and under the stars, and feel human again — first crushes and wild detours, dreams we're chasing and fears we hide, little wins and quiet losses.",
-      details: [
-        "Bandaje Trek, Western Ghats",
-        "Real conversations — on the bus, on the trail, under the stars",
-        "Hosted with a single agenda: connection, not just kilometres",
-      ],
-      meta: "More than a trek. A space for real connection.",
-      imageKey: "trekConnect" as const,
-    },
-  ],
+  closingLabel: "Book a Clarity Call",
+  closingHref: "/clarity-call",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -833,10 +525,6 @@ export const CUSHION_NOTES = {
   body: "No edits. No commentary. Just what comes up — fear, anger, drowsiness, the quiet bits in between. This is the practice from the inside.",
   ctaLabel: "Watch the actual sits on @sitwithsavan",
   ctaHref: "https://www.instagram.com/sitwithsavan/",
-  // Curated to 6 of the strongest, most distinct notes (down from 13).
-  // Quality > quantity: each one earns its place because it lands a moment
-  // a visitor can recognise in themselves. The full archive lives on the
-  // @sitwithsavan IG feed (linked via ctaLabel above).
   notes: [
     {
       day: "Day 4",
@@ -868,6 +556,21 @@ export const CUSHION_NOTES = {
       tag: "Honest",
       text: "Missed a day of meditation because of the open mic event I was organising. The practice is real. So is life.",
     },
+    {
+      day: "Day 36",
+      tag: "Loneliness",
+      text: "Was feeling lonely today. Sat for meditation and realised no person can fill this void. It is filled slowly by purpose, peace, silence and self-love.",
+    },
+    {
+      day: "Month 6",
+      tag: "Validation",
+      text: "I am becoming more aware of when I am acting out of fear of judgment rather than what genuinely feels right to me.",
+    },
+    {
+      day: "Month 6",
+      tag: "Thoughts",
+      text: "I still have those thoughts, but I am getting better at observing them instead of getting carried away by every one of them.",
+    },
   ],
 };
 
@@ -879,12 +582,12 @@ export const WHY_ME = {
   eyebrow: "Why work with me",
   heading: "I'm not the answer.",
   accent: "I'm the unhurried question.",
-  body: "I'm rooted in 7+ years of Vipassana meditation practice, have been exploring contemporary movement for the past 2 years, and host open mics that create spaces for honest expression and connection. I don't pretend to have figured it out — I'm in the work too. What I do bring is years of practice in the one craft that matters most in this room: listening without fixing, holding without rushing, asking the question you've been avoiding.",
+  body: "I'm rooted in 8 years of Vipassana meditation practice, have been exploring contemporary movement for the past 2 years, and host open mics that create spaces for honest expression and connection. I don't pretend to have figured it out — I'm in the work too. What I do bring is years of practice in the one craft that matters most in this room: listening without fixing, holding without rushing, asking the question you've been avoiding.",
   pillars: [
     {
-      stat: "7+ yrs",
+      stat: "8 yrs",
       title: "Vipassana practice",
-      body: "Seven years of daily sitting has trained me to listen without judgment, hold silence without flinching, and notice what's underneath the words.",
+      body: "Eight years of daily sitting has trained me to listen without judgment, hold silence without flinching, and notice what's underneath the words.",
     },
     {
       stat: "6+ yrs",
@@ -892,14 +595,14 @@ export const WHY_ME = {
       body: "I've been on the other side of this conversation for over six years, with coaches and mentors who are still walking with me. I know how it feels. I know what helps.",
     },
     {
-      stat: "12 people",
-      title: "Co-Active method — studied + practised",
-      body: "I work from the Co-Active Coaching framework — read closely from the foundational text, applied 1:1 with 12 people so far, and reflected on in conversation with my own coach. Not a formal certification, and I won't pretend it is. What I bring is a method I've put into real coaching rooms, the discipline to keep refining it with feedback, and the patience to listen at the speed of your actual thoughts.",
+      stat: "20+",
+      title: "Clarity Calls so far",
+      body: "Engineers, a business owner, an artist, people between decisions. Most came in overthinking and left with one clear next step.",
     },
     {
       stat: "Lived",
       title: "Practising in public",
-      body: "160+ days of running after a breakup (~70% consistency, streak still going). A year of hosting open mics. Daily 2-hour Vipassana sits posted raw on @sitwithsavan. I keep my own practice visible — so the work I ask of you is the work I'm doing too.",
+      body: "A 2-hour sit every day for 200+ days, posted raw on @sitwithsavan. A running streak I kept past day 160 after a breakup (about 70% consistency). A year of hosting open mics. I keep my own practice visible — so the work I ask of you is the work I'm doing too.",
     },
   ],
 };
@@ -965,7 +668,7 @@ export const VIDEO_TESTIMONIALS: Array<{
     src: "/videos/voice-CD_a42uB5Nw.mp4",
     embedUrl: "https://www.instagram.com/p/CD_a42uB5Nw/embed/",
     poster: "/photos/voices/voice-CD_a42uB5Nw.jpg",
-    posterAlt: "Urvi speaking on camera about being coached by Savan",
+    posterAlt: "Client speaking on camera about being coached by Savan",
   },
   {
     shortcode: "CFXTggNhcvv",
@@ -993,80 +696,129 @@ export const VIDEO_TESTIMONIALS: Array<{
 /*                          TESTIMONIALS (text quotes)                        */
 /* -------------------------------------------------------------------------- */
 
-// Placeholder voices — replace with real client quotes when ready.
-export const TESTIMONIALS = [
-  {
-    name: "A — Product Manager",
-    role: "Bangalore",
+/**
+ * Real messages from the Instagram "Testimonial" highlight. Use the wording
+ * exactly, with no names, photos or initials; attribute only by `label`.
+ */
+export type TestimonialId = "t1" | "t2" | "t3" | "t5" | "t6";
+
+export const TESTIMONIALS: Record<
+  TestimonialId,
+  { label: string; quote: string; note?: string }
+> = {
+  t1: {
+    label: "After a Clarity Call",
     quote:
-      "I'd been spinning on the same decision for weeks. One Clarity Call and the answer was just sitting there — Savan didn't tell me, he made room for me to hear it.",
+      "Having a talk with Savan has helped me in a way to organise and narrow down my thoughts as we go deep into the conversation to reach clarity by myself. He just listened and empathised with me. The conversation just flowed and it was a time well spent.",
   },
-  {
-    name: "R — Founder",
-    role: "Mumbai",
+  t2: {
+    label: "A message I woke up to, weeks after a call",
     quote:
-      "Savan doesn't perform. He listens like the silence on a Vipassana retreat. By the end of our session I knew what I'd been avoiding, and I knew my next step.",
+      "I've finally given my resignation today. Thank you so much for talking to me that day! I finally found some clarity and do the things I want to in my life now.",
+    note: "Her decision, not my advice. I don't tell anyone to quit or stay.",
   },
-  {
-    name: "P — Designer",
-    role: "Pune",
+  t3: {
+    label: "After a conversation",
     quote:
-      "What surprised me was how unhurried it felt. No coaching jargon, no scripts. Just a real, careful conversation. I left lighter and clearer.",
+      "There is some power in your words and meditation. I feel so much better today, thank you.",
   },
-  {
-    name: "M — Engineer",
-    role: "Berlin",
+  t5: {
+    label: "From a fellow meditator",
     quote:
-      "Three months of working with Savan re-shaped how I make decisions. The work is quiet, but the change is real.",
+      "I am also a Vipassana practitioner, but was falling short on my practice. Came across your videos, it gave me motivation to start over.",
   },
-];
+  t6: {
+    label: "From a follower",
+    quote:
+      "Your meditation videos are really relatable because it's so raw and real.",
+  },
+};
+
+export const HOME_TESTIMONIAL_IDS: TestimonialId[] = ["t1", "t2", "t3", "t5", "t6"];
+
+export const CHECKIN_STRIP = {
+  label: "From the daily accountability group",
+  bubbles: [
+    "Day 3. 15 min meditation done.",
+    "Day 9. Meditated 11 minutes.",
+    "Day 11. Silent sitting 10 min. Book 5 pages.",
+    "Day 16. 30 mins of meditation done.",
+    "I did 1 hour 20 minutes of meditation today.",
+  ],
+  caption: "Most people start with a few minutes. The group is where it becomes daily.",
+};
 
 /* -------------------------------------------------------------------------- */
 /*                                    FAQ                                     */
 /* -------------------------------------------------------------------------- */
 
-export const FAQ = [
+/**
+ * The meditation answers are Savan's own experience from his Instagram Q&A.
+ * Keep them as experience, not instructions.
+ */
+export const FAQ: Array<{ id: string; q: string; a: string }> = [
   {
-    q: "Is this therapy?",
-    a: "No — and I want to be honest about that. Therapy heals the past and is the right place to do that work. Coaching, what I do, helps you move forward in the present. We work with what's alive for you right now, settle the swirl, and find your next clear step. If you need therapy, I'll gladly point you toward therapists I trust.",
+    id: "q1",
+    q: "Are you a therapist? Is this therapy?",
+    a: "No. I'm a software engineer who has meditated for eight years and learned to listen. I don't diagnose or treat anything. A Clarity Call is one honest conversation about what's on your mind and what to do next. If therapy is the right place for what you're carrying, I'll tell you. If you're in crisis, please contact a professional. In India, Tele-MANAS is free on 14416, any time.",
   },
   {
-    q: "Do I need to be a meditator to work with you?",
-    a: "Not at all. My practice has shaped how I listen — but you don't need to sit, breathe in any particular way, or know anything about Vipassana. You just need to be willing to have an honest conversation.",
-  },
-  {
+    id: "q2",
     q: "What actually happens in a Clarity Call?",
-    a: "You bring whatever's loud in your head right now. We talk through it. I listen without fixing or rushing. We separate signal from noise, name what's actually true for you, and end with one clear next step you'll actually take. 45 minutes. No script. No homework you'll resent.",
+    a: "You talk. I listen, without judging and without giving advice. I reflect back what I hear, we separate what's real from what's noise, and you leave with one clear next step. That's the whole hour.",
   },
   {
-    q: "Why is the Clarity Call only ₹500?",
-    a: "Because I'm building this practice and I want the first conversation to be accessible. ₹500 is the real price — no surge, no upsell, no catch. Pay it once, get 45 minutes of unhurried, honest attention. If it's useful, we can talk about going deeper.",
+    id: "q3",
+    q: "Why ₹500? Is there a free call?",
+    a: "There's no free call. ₹500 is a small, real commitment so we both show up. It's ₹500 for 60 minutes, one to one.",
   },
   {
-    q: "When does the next 21-Day Level Up cohort start?",
-    a: "The next cohort begins on June 1. It's a 21-day container — limited to 10 people, daily 9 PM check-ins, weekend deep-dives, and some weekends we meet in person for a coffee or short walk so the cohort knows each other beyond Zoom. Once the 10 spots are taken, we close the door until the next cohort. Message me on WhatsApp (+91 87623 52136) to lock your seat.",
+    id: "q4",
+    q: "Do I need to meditate to work with you?",
+    a: "No. Most people who call have never meditated or stopped long ago. The call is a conversation, not a meditation session.",
   },
   {
-    q: "How is the 3-month 1:1 coaching different?",
-    a: "A Clarity Call is one conversation for one decision. The 3-month container is for when you sense the shift you need is bigger — your mind-set, your rhythm, the way you meet your own life. We work weekly for three months until something fundamental moves. It begins with a free 30-minute discovery call, because the fit has to be right.",
+    id: "q5",
+    q: "Can you teach me Vipassana? Where should I begin?",
+    a: "I'm not a teacher. The easiest way to learn is a 10-day Vipassana course near you. The teacher and the environment give you everything you need, and the courses run on donations. I'm happy to tell you what mine were like.",
   },
   {
-    q: "Are you a 'guru' or a teacher of meditation?",
-    a: "No. I'm a practitioner — I sit daily, imperfectly, like everyone else. I'm not here to teach you Vipassana or any spiritual technique. I'm here to sit with you while you find your own clarity. The years of practice have shaped my listening, not my authority.",
+    id: "q6",
+    q: "What has meditation actually changed for you?",
+    a: "I sleep better, I'm calmer, and I can focus on work for hours. I use my phone far less. I worry less about what people think of me. I still get negative thoughts every day. They just don't run the day anymore.",
   },
   {
-    q: "What if I'm not in India?",
-    a: "All of my work is online and 1:1. Clients from Berlin, Singapore, the US and beyond. We'll find a time that works in both our zones.",
+    id: "q7",
+    q: "How do you find 2 hours a day with a full-time job?",
+    a: "I don't find it, I protect it. Some days it's split into two sittings. I've sat on a bus and during an office offsite. I didn't start here. I began with 30 minutes, did an hour a day for seven years, and only then moved to two.",
   },
   {
-    q: "How do I actually book?",
-    a: 'The fastest way is WhatsApp — message me at +91 87623 52136 and tell me what you\'re here for (Clarity Call, 21-Day Level Up, or 3-month 1:1). I read every message personally. You can also DM "CLARITY" / "LEVEL UP" on Instagram @sitwithsavan if that\'s more your style.',
+    id: "q8",
+    q: "I stopped meditating. How do I restart?",
+    a: "Smaller than feels useful. What worked for me: one minute a day, same place, same time, for 30 days before adding more. And when I miss a day, I sit the next day without making it a story.",
   },
   {
-    q: "How do I find out about your Open Mic, Human Connections, or Trek & Connect events?",
-    a: "These are ticketed community events I host on the side — separate from coaching. The fastest way to stay in the loop is the WhatsApp community: https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv — every new event drops there first with date, venue, and ticket link. You can also follow @sitwithsavan on Instagram for a slower trickle.",
+    id: "q9",
+    q: "What is the 3-month program?",
+    a: "Twelve one-to-one sessions, a daily WhatsApp check-in group, and a meditation habit built around your life. It always begins with a Clarity Call. If it looks like a fit, I'll explain the details on the call.",
   },
   {
+    id: "q10",
+    q: "I'm not in India. Can we still talk?",
+    a: "Yes. Message me and we'll find a time that works across time zones and sort out payment.",
+  },
+  {
+    id: "q11",
+    q: "How do I book?",
+    a: 'Tap "Book on WhatsApp" on this site, or DM the word "CLARITY" to @sitwithsavan on Instagram. I reply personally, we fix a time, you pay ₹500, and I send the call link.',
+  },
+  {
+    id: "q12",
+    q: "Are you a guru?",
+    a: "No. I'm an engineer who sits two hours every day and shares what I actually see. I still have fears, insecurities and bad days.",
+  },
+  {
+    id: "reschedule",
     q: "What's your reschedule / cancellation policy?",
     a: "Life happens — if something comes up, message me and we'll reschedule once, with kindness. Beyond one reschedule it starts to disrupt the rhythm (mine and the cohort's), so I keep that line clear. Transfers to a friend aren't possible — the spot was held for you, and the work is personal. I'd rather we have an honest conversation up front than chase rules later.",
   },
@@ -1098,50 +850,24 @@ export const INSTAGRAM_POSTS: Array<{
   kind?: "post" | "reel";
 }> = [
   {
-    src: "/photos/instagram/insta-6-meditation.jpg",
-    href: "https://www.instagram.com/p/B-IMz5phIEM/",
-    caption: "The practice — sitting with whatever is.",
-    kind: "post",
-  },
-  {
     src: "/photos/instagram/insta-7-reel.jpg",
     href: "https://www.instagram.com/reel/DX1YfQtTrae/",
     caption: "Day 19 · 2-hour Vipassana sit.",
     kind: "reel",
   },
-  {
-    src: "/photos/instagram/insta-2.jpg",
-    href: "https://www.instagram.com/p/DVJUeyDE8d_/",
-    caption: "Open mic with Savan — Feb 14th edition.",
-    kind: "post",
-  },
-  {
-    src: "/photos/instagram/insta-3.jpg",
-    href: "https://www.instagram.com/p/DUip0IZkyTt/",
-    caption: "When the room finds its voice.",
-    kind: "post",
-  },
-  {
-    src: "/photos/instagram/insta-1.jpg",
-    href: "https://www.instagram.com/p/DV5720Dk-21/",
-    caption: "Open mic family — Servira, Koramangala.",
-    kind: "post",
-  },
-  {
-    src: "/photos/instagram/insta-4.jpg",
-    href: "https://www.instagram.com/p/DO2o01RkwgI/",
-    caption: "Small joys on the road.",
-    kind: "reel",
-  },
-  {
-    src: "/photos/instagram/insta-5.jpg",
-    href: "https://www.instagram.com/p/DN27TDi5ruD/",
-    caption: "Open mic, Bangalore — full house.",
-    kind: "post",
-  },
 ];
 
-export const INSTAGRAM_LIVE_POSTS: string[] = [
-  // Paste real post URLs here when ready, e.g.:
-  // "https://www.instagram.com/p/DWymluLk6tI/",
-];
+/* -------------------------------------------------------------------------- */
+/*                        DAY 202 REEL (home, after "Is this you?")           */
+/* -------------------------------------------------------------------------- */
+
+export const DAY_202_REEL = {
+  eyebrow: "From @sitwithsavan",
+  heading:
+    "I'm not a guru. I'm an engineer who has sat 2 hours every day, and I'm sharing what I actually see.",
+  // Pinned "Day 202" Reel on @sitwithsavan. Until the URL is supplied the
+  // block links to the profile instead of embedding the Reel.
+  reelUrl: null as string | null,
+  linkLabel: "Watch the daily sits on @sitwithsavan",
+  linkHref: SITE.instagramUrl,
+};

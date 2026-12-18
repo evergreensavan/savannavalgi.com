@@ -8,7 +8,7 @@
  *
  * Each event answers a specific question we'd actually ask:
  *   - whatsapp_click  → which CTA placements actually drive WhatsApp opens?
- *   - instagram_click → does IG work as an alt funnel? Which IG account?
+ *   - instagram_click → does IG work as an alt funnel?
  *   - offering_explored → which offering card on the homepage gets the most
  *                         "tell me more" curiosity?
  *   - read_full_story → who's deeply curious enough to leave the homepage
@@ -17,7 +17,7 @@
  *
  * Usage:
  *   import { trackWhatsappClick } from "@/lib/analytics";
- *   <a onClick={() => trackWhatsappClick({ location: "header", offering: "level_up" })} ... />
+ *   <a onClick={() => trackWhatsappClick({ location: "header", offering: "clarity_call" })} ... />
  *
  * All events are no-ops on the server, in dev, and when GA isn't loaded
  * (e.g. NEXT_PUBLIC_GA_ID isn't set on this environment, or an ad-blocker
@@ -29,7 +29,6 @@
 // mess from string-literal drift).
 export type CtaLocation =
   | "header" // desktop or mobile header pill
-  | "hero_pill" // /level-up clickable date pill
   | "bottom_cta" // any page's closing CTA card
   | "offering_card" // homepage offerings grid card
   | "faq_tail" // soft line below the FAQ
@@ -42,14 +41,10 @@ export type CtaLocation =
 // "general" = no specific offering attached (e.g. footer link).
 export type OfferingKey =
   | "clarity_call"
-  | "level_up"
   | "coaching" // 3-month 1:1
-  | "spaces" // community gatherings
   | "general";
 
-// Instagram has two distinct accounts that serve different purposes —
-// tracking which one was clicked tells us where attention flows.
-export type InstagramAccount = "savannavalgi" | "sitwithsavan";
+export type InstagramAccount = "sitwithsavan";
 
 // Minimal global declaration for window.gtag — added by @next/third-parties
 // at runtime once GA4 loads. Marked optional so server-side calls compile.

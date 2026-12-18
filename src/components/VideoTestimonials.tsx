@@ -3,11 +3,17 @@
 import { ExternalLink, ChevronRight } from "lucide-react";
 import Reveal from "./Reveal";
 import InlineVideo from "./InlineVideo";
-import { VIDEO_TESTIMONIALS, SITE } from "@/lib/content";
-import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
+import TestimonialCard from "./TestimonialCard";
+import {
+  VIDEO_TESTIMONIALS,
+  HOME_TESTIMONIAL_IDS,
+  SITE,
+} from "@/lib/content";
 
 /**
  * VideoTestimonials — "In their own voice."
+ *
+ * Written quotes (no names) come first, then the 2020 video reflections.
  *
  * Each testimonial renders as a polaroid-style card matching the aesthetic
  * of the story photos: rounded ivory frame, soft shadow, dawn-coral play
@@ -44,10 +50,22 @@ export default function VideoTestimonials() {
             <span className="italic text-dawn-300 font-normal">voice.</span>
           </h2>
           <p className="mt-5 text-mountain-100/80 text-sm md:text-base leading-relaxed max-w-xl mx-auto">
-            Real reflections, recorded by the people themselves and shared on
-            Instagram. Tap any card to play — unscripted, unedited, in their
-            own time.
+            In their own words. Names removed for privacy.
           </p>
+        </Reveal>
+
+        <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {HOME_TESTIMONIAL_IDS.map((id, i) => (
+            <Reveal key={id} delay={i * 0.05}>
+              <TestimonialCard id={id} tone="dark" />
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal className="mt-20 text-center">
+          <h3 className="text-xs uppercase tracking-[0.28em] text-dawn-300 font-medium">
+            From earlier coaching work (2020)
+          </h3>
         </Reveal>
 
         {/* Cards — responsive layout:
@@ -58,7 +76,7 @@ export default function VideoTestimonials() {
                 columns the right balance for tablet+ widths).
             The "Swipe →" hint only renders on mobile, fades out once any
             scroll has happened (CSS-only, no JS state). */}
-        <div className="mt-14">
+        <div className="mt-10">
           {/* MOBILE: swipe carousel */}
           <div className="sm:hidden -mx-6 px-6 overflow-x-auto snap-x snap-mandatory scrollbar-hide flex gap-4 pb-2">
             {VIDEO_TESTIMONIALS.map((v, i) => (

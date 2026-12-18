@@ -1,18 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import Reveal from "./Reveal";
 import { LEVEL_UP } from "@/lib/content";
-import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 import {
   Sparkles,
   Moon,
   CalendarDays,
   CheckCircle2,
-  XCircle,
-  Coins,
   Users,
   ArrowRight,
-  Calendar,
 } from "lucide-react";
 
 /**
@@ -78,32 +75,6 @@ export default function LevelUp() {
           <p className="mt-5 text-mountain-500 text-sm md:text-base tracking-wide">
             {LEVEL_UP.hook}
           </p>
-
-          {/* Cohort CTA pill — was an informational div, now a clickable
-              link to WhatsApp. This is the page's primary above-the-fold
-              CTA on mobile (since the header CTA is desktop-only). The
-              arrow + hover lift make the click affordance unmistakable;
-              the dawn-500 color preserves urgency. */}
-          <a
-            href={LEVEL_UP.ctaPrimaryHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group mt-6 inline-flex items-center gap-2.5 rounded-full bg-dawn-500 hover:bg-dawn-600 transition-all duration-200 text-ivory pl-3 pr-4 py-2 shadow-soft hover:shadow-glow hover:-translate-y-0.5"
-          >
-            <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-ivory/20">
-              <Calendar className="w-3.5 h-3.5" />
-            </span>
-            <span className="text-[11px] uppercase tracking-[0.22em] font-medium opacity-95">
-              Reserve my spot
-            </span>
-            <span className="font-display text-lg md:text-xl leading-none">
-              {LEVEL_UP.nextCohortDate}
-            </span>
-            <ArrowRight
-              className="w-4 h-4 ml-0.5 transition-transform group-hover:translate-x-0.5"
-              aria-hidden
-            />
-          </a>
         </Reveal>
 
         {/* ─────────────────────────────── hero photo ───────────────────────────────
@@ -268,7 +239,7 @@ export default function LevelUp() {
                   What the daily check-ins actually looked like.
                 </h4>
                 <p className="mt-4 text-sm text-mountain-500 italic">
-                  Real WhatsApp messages from the last cohort.
+                  Real WhatsApp messages from the cohort.
                 </p>
               </div>
             </Reveal>
@@ -432,148 +403,15 @@ export default function LevelUp() {
           </Reveal>
         </div>
 
-        {/* ─────────────────────────────── skin in the game ─────────────────────────────── */}
-        <div className="mt-24">
-          <Reveal>
-            <div className="flex items-center gap-3 text-dawn-500">
-              <Coins className="w-4 h-4" />
-              <p className="text-xs uppercase tracking-[0.24em] font-medium">
-                {LEVEL_UP.skinHeading}
-              </p>
-            </div>
-            <h3 className="font-display text-3xl md:text-4xl text-mountain-700 mt-3 leading-tight max-w-3xl">
-              {LEVEL_UP.skinSub}
-            </h3>
-          </Reveal>
-
-          <div className="mt-10 grid md:grid-cols-3 gap-5">
-            {LEVEL_UP.skinTerms.map((t, i) => (
-              <Reveal key={t.label} delay={i * 0.06}>
-                <div className="h-full rounded-2xl bg-gradient-to-br from-dawn-50 to-ivory-50 border border-dawn-200/60 p-7 hover:shadow-soft transition-all duration-500">
-                  <p className="text-xs uppercase tracking-[0.22em] text-mountain-400 font-medium">
-                    {t.label}
-                  </p>
-                  <p className="mt-4 font-display text-3xl md:text-4xl text-mountain-700 leading-tight">
-                    {t.value}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal delay={0.1}>
-            <p className="mt-8 font-display text-xl md:text-2xl text-mountain-600 italic max-w-3xl leading-snug">
-              "{LEVEL_UP.skinPunchline}"
-            </p>
-          </Reveal>
-        </div>
-
-        {/* ─────────────────────────────── cohort ─────────────────────────────── */}
-        <Reveal>
-          <div className="mt-20 rounded-2xl border border-mountain-100 bg-ivory-50 p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6">
-            <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-full bg-dawn-100 flex items-center justify-center text-dawn-600 shrink-0">
-                <Users className="w-5 h-5" />
-              </div>
-              <div>
-                <p className="text-xs uppercase tracking-[0.24em] text-dawn-500 font-medium">
-                  {LEVEL_UP.cohortHeading}
-                </p>
-                <p className="mt-1 font-display text-2xl text-mountain-700">
-                  10 spots only
-                </p>
-              </div>
-            </div>
-            <p className="md:ml-auto md:max-w-xl text-mountain-600 leading-relaxed">
-              {LEVEL_UP.cohortBody}
-            </p>
-          </div>
-        </Reveal>
-
-        {/* ─────────────────────────────── for / not for ─────────────────────────────── */}
-        <div className="mt-20 grid md:grid-cols-2 gap-6">
-          <Reveal>
-            <div className="h-full rounded-2xl bg-sage-100/60 border border-sage-200 p-8">
-              <div className="flex items-center gap-2 text-sage-400">
-                <CheckCircle2 className="w-5 h-5" />
-                <p className="text-xs uppercase tracking-[0.24em] font-medium">
-                  {LEVEL_UP.forHeading}
-                </p>
-              </div>
-              <ul className="mt-6 space-y-3">
-                {LEVEL_UP.forList.map((line) => (
-                  <li
-                    key={line}
-                    className="flex gap-3 text-mountain-700 leading-relaxed"
-                  >
-                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-sage-400 shrink-0" />
-                    <span>{line}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.06}>
-            <div className="h-full rounded-2xl bg-ivory-50 border border-mountain-100 p-8">
-              <div className="flex items-center gap-2 text-mountain-400">
-                <XCircle className="w-5 h-5" />
-                <p className="text-xs uppercase tracking-[0.24em] font-medium">
-                  {LEVEL_UP.notForHeading}
-                </p>
-              </div>
-              <ul className="mt-6 space-y-3">
-                {LEVEL_UP.notForList.map((line) => (
-                  <li
-                    key={line}
-                    className="flex gap-3 text-mountain-500 leading-relaxed"
-                  >
-                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-mountain-300 shrink-0" />
-                    <span>{line}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-        </div>
-
-        {/* ─────────────────────────────── CTA ─────────────────────────────── */}
         <Reveal delay={0.05}>
-          <div className="mt-20 rounded-3xl bg-gradient-to-br from-mountain-700 to-mountain-800 text-ivory p-10 md:p-14 text-center relative overflow-hidden">
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(240,164,135,0.25),_transparent_60%)]"
-            />
-            <div className="relative">
-              <p className="text-xs uppercase tracking-[0.28em] text-dawn-200 font-medium">
-                {LEVEL_UP.nextCohortLabel} · {LEVEL_UP.nextCohortDate}
-              </p>
-              <h3 className="font-display text-3xl md:text-5xl mt-4 leading-tight">
-                {LEVEL_UP.ctaHeading}
-              </h3>
-              <p className="mt-5 max-w-xl mx-auto text-ivory/80 leading-relaxed">
-                {LEVEL_UP.ctaBody}
-              </p>
-              <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a
-                  href={LEVEL_UP.ctaPrimaryHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-dawn-400 hover:bg-dawn-500 text-mountain-800 font-medium shadow-glow transition-all duration-300 hover:-translate-y-0.5"
-                >
-                  {LEVEL_UP.ctaPrimary}
-                  <ArrowRight className="w-4 h-4" />
-                </a>
-                <a
-                  href={LEVEL_UP.ctaSecondaryHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-ivory/30 hover:border-ivory text-ivory/90 hover:text-ivory transition-colors"
-                >
-                  {LEVEL_UP.ctaSecondary}
-                </a>
-              </div>
-            </div>
+          <div className="mt-20 flex justify-center">
+            <Link
+              href={LEVEL_UP.closingHref}
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-mountain-700 hover:bg-mountain-600 text-ivory font-medium shadow-soft transition-all duration-300 hover:-translate-y-0.5"
+            >
+              {LEVEL_UP.closingLabel}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </Reveal>
       </div>

@@ -3,12 +3,6 @@
 import { Check, Sparkles, ArrowUpRight } from "lucide-react";
 import Reveal from "./Reveal";
 import { OFFERINGS } from "@/lib/content";
-import {
-  trackWhatsappClick,
-  trackInstagramClick,
-  trackOfferingExplored,
-  type OfferingKey,
-} from "@/lib/analytics";
 
 export default function Offerings() {
   return (
@@ -22,11 +16,11 @@ export default function Offerings() {
             What I offer
           </p>
           <h2 className="font-display text-4xl md:text-5xl text-mountain-700 mt-4 max-w-3xl mx-auto text-center leading-tight">
-            Three rooms.
-            <span className="italic text-dawn-500 font-normal"> One conversation at a time.</span>
+            Start with
+            <span className="italic text-dawn-500 font-normal"> one conversation.</span>
           </h2>
           <p className="mt-5 text-mountain-600 max-w-2xl mx-auto text-center leading-relaxed">
-            Start with a single Clarity Call. Or step deeper. Each space is held with the same care — quiet, real, unhurried.
+            Everyone starts with a Clarity Call. If it helps and you want to go further, there&apos;s a three-month option.
           </p>
           {/* Tiny clarification chip — replaces the standalone NotTherapy
               section. Visitors who came worried "is this therapy?" get the
@@ -36,7 +30,7 @@ export default function Offerings() {
           </p>
         </Reveal>
 
-        <div className="mt-14 grid md:grid-cols-3 gap-6">
+        <div className="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {OFFERINGS.map((o, i) => (
             <Reveal key={o.id} delay={i * 0.08}>
               <div
@@ -130,13 +124,15 @@ export default function Offerings() {
                   }`}
                 />
 
-                <p
-                  className={`text-[11px] uppercase tracking-[0.2em] mb-3 ${
-                    o.highlighted ? "text-dawn-200" : "text-dawn-500"
-                  }`}
-                >
-                  {o.availability}
-                </p>
+                {o.availability && (
+                  <p
+                    className={`text-[11px] uppercase tracking-[0.2em] mb-3 ${
+                      o.highlighted ? "text-dawn-200" : "text-dawn-500"
+                    }`}
+                  >
+                    {o.availability}
+                  </p>
+                )}
 
                 <ul className="space-y-2.5 flex-1">
                   {o.features.map((f) => (
@@ -177,6 +173,18 @@ export default function Offerings() {
                       className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                     />
                   </a>
+                  {o.instagramCtaHref && o.instagramCtaLabel && (
+                    <a
+                      href={o.instagramCtaHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`text-center text-sm underline-offset-4 hover:underline ${
+                        o.highlighted ? "text-ivory/90" : "text-mountain-600"
+                      }`}
+                    >
+                      {o.instagramCtaLabel}
+                    </a>
+                  )}
                   {o.secondaryCtaHref && o.secondaryCtaLabel && (
                     <a
                       href={o.secondaryCtaHref}

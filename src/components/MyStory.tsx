@@ -10,13 +10,13 @@ import { trackReadFullStory } from "@/lib/analytics";
 
 /**
  * Indexes (in STORY.beats) used for the condensed homepage view. The full
- * 9-beat arc lives at /story; the homepage shows only:
+ * 7-beat arc lives at /story; the homepage shows only:
  *   1 → "Meditation, the door"   (origin)
- *   6 → "Day 100. Day 160. Still running." (visible practice + video)
- *   8 → "Now — practising in public, holding space in private" (landing)
+ *   4 → "Day 100. Day 160. Still running." (visible practice + video)
+ *   6 → "Now — practising in public, holding space in private" (landing)
  * Three beats give 80% of the trust signal in 30% of the scroll.
  */
-const CONDENSED_BEAT_INDEXES = [1, 6, 8] as const;
+const CONDENSED_BEAT_INDEXES = [1, 4, 6] as const;
 
 /**
  * Pull-quote shown only on the condensed homepage view, between the 2nd

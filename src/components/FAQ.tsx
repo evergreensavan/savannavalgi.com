@@ -5,7 +5,6 @@ import { Plus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Reveal from "./Reveal";
 import { FAQ as FAQS, SITE } from "@/lib/content";
-import { trackWhatsappClick } from "@/lib/analytics";
 
 /**
  * Render a string with any embedded http(s) URLs converted into clickable
@@ -47,8 +46,11 @@ function linkify(text: string): ReactNode[] {
   return out;
 }
 
-export default function FAQ() {
+export default function FAQ({ ids }: { ids?: readonly string[] } = {}) {
   const [open, setOpen] = useState<number | null>(0);
+  const items = ids
+    ? ids.flatMap((id) => FAQS.filter((f) => f.id === id))
+    : FAQS;
 
   return (
     <section id="faq" className="py-20 md:py-28 bg-mountain-50">
@@ -64,10 +66,10 @@ export default function FAQ() {
         </Reveal>
 
         <div className="mt-14 space-y-3">
-          {FAQS.map((f, i) => {
+          {items.map((f, i) => {
             const isOpen = open === i;
             return (
-              <Reveal key={f.q} delay={i * 0.03}>
+              <Reveal key={f.id} delay={i * 0.03}>
                 <div
                   className={`rounded-2xl border transition-all duration-300 ${
                     isOpen

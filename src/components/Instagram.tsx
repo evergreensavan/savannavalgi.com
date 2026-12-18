@@ -4,9 +4,10 @@ import {
   Instagram as InstaIcon,
   ArrowUpRight,
   Circle,
+  Play,
 } from "lucide-react";
 import Reveal from "./Reveal";
-import { SITE } from "@/lib/content";
+import { INSTAGRAM_POSTS, SITE } from "@/lib/content";
 
 export default function Instagram() {
   return (
@@ -78,7 +79,7 @@ export default function Instagram() {
                 {SITE.practiceInstagramBio}
               </p>
               <span className="md:ml-auto inline-flex items-center gap-2 text-sm text-dawn-200 group-hover:text-ivory transition-colors">
-                Watch the sits
+                Follow {SITE.practiceInstagramHandle}
                 <ArrowUpRight
                   size={14}
                   className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -87,6 +88,42 @@ export default function Instagram() {
             </div>
           </a>
         </Reveal>
+
+        <div className="mt-10 flex flex-wrap justify-center gap-4">
+          {INSTAGRAM_POSTS.map((p, i) => (
+            <Reveal key={p.src} delay={0.1 + i * 0.04}>
+              <a
+                href={p.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open this ${p.kind ?? "post"} on Instagram`}
+                className="group relative block w-56 md:w-64 aspect-square overflow-hidden rounded-xl bg-ivory-50 border border-mountain-100"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={p.src}
+                  alt={p.caption}
+                  className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-mountain-700/0 group-hover:bg-mountain-700/70 transition-colors duration-500 grid place-items-center p-3">
+                  <p className="opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-ivory text-xs md:text-sm text-center italic leading-snug">
+                    {p.caption}
+                  </p>
+                </div>
+                {p.kind === "reel" && (
+                  <div className="absolute top-2 left-2 w-7 h-7 rounded-full bg-mountain-900/55 backdrop-blur-sm grid place-items-center">
+                    <Play
+                      size={12}
+                      className="text-ivory translate-x-[1px]"
+                      fill="currentColor"
+                    />
+                  </div>
+                )}
+              </a>
+            </Reveal>
+          ))}
+        </div>
 
         {/* Footer CTA */}
         <Reveal delay={0.15}>

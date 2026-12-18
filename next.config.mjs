@@ -41,6 +41,7 @@ const nextConfig = {
         destination: "https://savannavalgi.com/:path*",
         permanent: true,
       },
+      { source: "/spaces", destination: "/", statusCode: 301 },
     ];
   },
 };

@@ -1,41 +1,49 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import ThreeMonthCoaching from "@/components/ThreeMonthCoaching";
-import VideoTestimonials from "@/components/VideoTestimonials";
+import FAQ from "@/components/FAQ";
+import ClosingCta from "@/components/ClosingCta";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
+import { THREE_MONTH } from "@/lib/content";
 
 /**
- * /coaching — dedicated deep-dive page for 3-Month 1:1 Coaching.
- *
- * Same shape as /clarity-call, /level-up, and /spaces — focused,
- * conversion-oriented, with Voices between the deep-dive content and
- * the final CTA so social proof shows up at the moment of decision.
+ * /coaching — dedicated page for 3-Month 1:1 Coaching. No price anywhere,
+ * including the meta tags.
  *
  *   Header (back to home via logo)
- *   ThreeMonthCoaching (full deep-dive incl. discovery-call section)
- *   Voices (real video testimonials)
- *   BookingForm (final WhatsApp CTA)
+ *   ThreeMonthCoaching (hero → is this you → how it works → check-ins → outcomes → how it begins)
+ *   FAQ (Q1, Q5, Q8, Q9)
+ *   ClosingCta
+ *   BookingForm (contact block)
  *   Footer
- *
- * Visitors arrive here via the "What I offer" header dropdown, the
- * Offerings card secondary CTA on the homepage, or direct link share.
  */
 
+const TITLE =
+  "3-Month 1:1 Coaching: a clearer mind and a meditation habit that lasts · Savan Navalgi";
+const DESCRIPTION =
+  "Three months of 1:1 conversations and daily accountability. Sort out what's on your mind and build a meditation habit you can keep on your own. Begins with a Clarity Call.";
+const OG_DESCRIPTION =
+  "12 one-to-one sessions · daily accountability · a meditation habit that's yours.";
+
 export const metadata: Metadata = {
-  title:
-    "3-Month 1:1 Coaching — Awareness-led, weekly with Savan Navalgi",
-  description:
-    "A 12-week 1:1 awareness coaching container for honest mind-set and lifestyle change. Weekly 60-min sessions, WhatsApp support between, begins with a free 30-min discovery call. By application.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: {
     canonical: "/coaching",
   },
   openGraph: {
-    title: "3-Month 1:1 Coaching with Savan Navalgi",
-    description:
-      "12 weeks · weekly 1:1 · By application. Begins with a free 30-min discovery call. Real change, real rhythm, real you.",
+    title: TITLE,
+    description: OG_DESCRIPTION,
     url: "/coaching",
     type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: OG_DESCRIPTION,
+    images: ["/og-image.jpg"],
   },
 };
 
@@ -44,7 +52,18 @@ export default function CoachingPage() {
     <main className="overflow-x-hidden">
       <Header />
       <ThreeMonthCoaching />
-      <VideoTestimonials />
+      <FAQ ids={THREE_MONTH.faqIds} />
+      <ClosingCta
+        heading={THREE_MONTH.closingHeading}
+        primary={{
+          label: THREE_MONTH.ctaPrimary,
+          href: THREE_MONTH.ctaPrimaryHref,
+        }}
+        secondary={{
+          label: THREE_MONTH.ctaSecondary,
+          href: THREE_MONTH.ctaSecondaryHref,
+        }}
+      />
       <BookingForm />
       <Footer />
     </main>

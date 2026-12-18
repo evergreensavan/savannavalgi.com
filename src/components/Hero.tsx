@@ -89,7 +89,7 @@ export default function Hero() {
             className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4"
           >
             <a
-              href="#offerings"
+              href="/clarity-call"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-mountain-700 hover:bg-mountain-600 text-ivory px-7 py-4 text-sm md:text-base tracking-wide transition-colors shadow-soft"
             >
               Book a Clarity Call

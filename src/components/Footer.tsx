@@ -2,7 +2,6 @@
 
 import { Instagram, MessageCircle } from "lucide-react";
 import { SITE } from "@/lib/content";
-import { trackWhatsappClick, trackInstagramClick } from "@/lib/analytics";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -16,7 +15,7 @@ export default function Footer() {
             {SITE.tagline}
           </p>
           <p className="mt-6 text-sm leading-relaxed text-ivory/65 max-w-sm">
-            I&apos;m not a teacher. I hold space for people to pause, reflect, and
+            I&apos;m not a teacher. I listen while people pause, reflect, and
             find the next clear step — through Clarity Calls and 1:1 coaching.
           </p>
         </div>
@@ -47,7 +46,7 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a className="hover:text-dawn-300" href="/#contact">
+              <a className="hover:text-dawn-300" href="/clarity-call">
                 Book a Clarity Call
               </a>
             </li>
@@ -67,7 +66,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                WhatsApp · {SITE.whatsappDisplay}
+                WhatsApp
               </a>
             </li>
             <li className="flex items-center gap-3">

@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ExternalLink, ArrowRight } from "lucide-react";
 import { SITE } from "@/lib/content";
-import { trackWhatsappClick, type OfferingKey } from "@/lib/analytics";
 
 /**
  * Nav link shape.
@@ -40,12 +39,10 @@ const NAV: NavItem[] = [
     label: "What I offer",
     children: [
       { href: "/clarity-call", label: "Clarity Call" },
-      { href: "/level-up", label: "21-Day Level Up" },
       { href: "/coaching", label: "3-Month 1:1 Coaching" },
     ],
   },
   { href: "/#testimonials", label: "Voices" },
-  { href: "/spaces", label: "Spaces" },
   { href: "/#notes", label: "Notes" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#contact", label: "Contact" },
@@ -54,53 +51,29 @@ const NAV: NavItem[] = [
 /**
  * Header CTA shape — one entry per route.
  *
- * The visitor's *intent* depends on which page they're reading. A blanket
- * "Book a Clarity Call" button felt mismatched on the deep-dive pages
- * (someone on /level-up has already chosen Level Up — give them the
- * matching action, not a generic clarity-call funnel). So we resolve the
- * CTA per-route via usePathname() below.
+ * Every page funnels to the Clarity Call. On /clarity-call itself the
+ * button goes straight to WhatsApp; everywhere else it opens /clarity-call.
  *
  * `external: true` opens in a new tab + adds the WhatsApp/IG arrow icon
  * styling (handled at render-time).
- *
- * Note: header CTA is desktop-only. On mobile, each page surfaces its
- * own contextual CTA inline (e.g. the clickable date pill on /level-up).
  */
 type HeaderCta = { label: string; href: string; external?: boolean };
 
 const ROUTE_CTAS: Record<string, HeaderCta> = {
-  // Dedicated 21-Day Level Up page → direct WhatsApp claim, prefilled
-  // with the cohort the visitor is reading about.
-  "/level-up": {
-    label: "Reserve my spot",
-    href: "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20join%20the%20June%201%20Level%20Up%20cohort.",
-    external: true,
-  },
-  // 3-Month 1:1 Coaching page → matches the page's own primary CTA tone.
   "/coaching": {
-    label: "Apply for 1:1 coaching",
-    href: "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20apply%20for%20the%203-month%201%3A1%20discovery%20call.",
-    external: true,
+    label: "Start with a Clarity Call",
+    href: "/clarity-call",
   },
-  // Clarity Call page → straight to WhatsApp with the matching prefill,
-  // not /#offerings (they've already chosen Clarity Call).
   "/clarity-call": {
-    label: "Book a Clarity Call",
-    href: "https://wa.me/918762352136?text=Hi%20Savan%2C%20I%27d%20like%20to%20book%20a%20Clarity%20Call.",
-    external: true,
-  },
-  // Spaces page is community / event-led, not a coaching offering — so
-  // the CTA matches the page's own primary action.
-  "/spaces": {
-    label: "Join the WhatsApp community",
-    href: "https://chat.whatsapp.com/Ex2F7TusmnU0iFvRrbfkEv",
+    label: "Book on WhatsApp",
+    href: SITE.whatsappUrlClarity,
     external: true,
   },
 };
 
 const DEFAULT_CTA: HeaderCta = {
   label: "Book a Clarity Call",
-  href: "/#offerings",
+  href: "/clarity-call",
 };
 
 export default function Header() {

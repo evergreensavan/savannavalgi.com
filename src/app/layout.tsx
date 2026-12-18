@@ -27,17 +27,17 @@ const OG_IMAGE = "/og-image.jpg";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Savan Navalgi — Clarity Calls & 1:1 Awareness Coaching",
+    default: "Savan Navalgi — Clarity Calls & 1:1 Coaching",
     template: "%s · Savan Navalgi",
   },
   description:
-    "Savan Navalgi — Vipassana practitioner and 1:1 awareness coach based in Bangalore. I hold space for people who feel stuck or overthinking, and together we find the next clear step. Book a 45-min Clarity Call.",
+    "Savan Navalgi — Vipassana practitioner of 8 years and 1:1 clarity coach based in Bangalore. I sit alongside people who feel stuck or overthinking, and together we find the next clear step. Book a 60-minute Clarity Call.",
   keywords: [
     "Savan Navalgi",
     "savannavalgi",
     "clarity coaching",
     "1:1 coaching India",
-    "awareness coach Bangalore",
+    "clarity coach Bangalore",
     "Co-Active coaching",
     "Vipassana practitioner",
     "clarity call",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Savan Navalgi — Clarity Calls & 1:1 Coaching",
     description:
-      "I'm not a teacher. I hold space. Vipassana practitioner. 1:1 awareness coach. Book a 45-min Clarity Call to find your next clear step.",
+      "I'm not a teacher. I hold space. Vipassana practitioner. 1:1 clarity coach. Book a 60-minute Clarity Call to find your next clear step.",
     url: SITE_URL,
     siteName: "Savan Navalgi",
     images: [
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Savan Navalgi — Awareness coach, Vipassana practitioner",
+        alt: "Savan Navalgi — Clarity coach, Vipassana practitioner",
       },
     ],
     type: "website",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Savan Navalgi — Clarity Calls & 1:1 Coaching",
     description:
-      "Vipassana practitioner. 1:1 awareness coach. I hold space for clarity + action.",
+      "Vipassana practitioner. 1:1 clarity coach. A 60-minute Clarity Call to find your next clear step.",
     images: [OG_IMAGE],
   },
   // Search engine guidance: index everything, follow links, but ask for
@@ -110,9 +110,9 @@ const personJsonLd = {
   alternateName: "savannavalgi",
   url: SITE_URL,
   image: `${SITE_URL}${OG_IMAGE}`,
-  jobTitle: "Awareness Coach",
+  jobTitle: "Clarity Coach",
   description:
-    "Vipassana practitioner and 1:1 awareness coach offering Clarity Calls, a 21-Day Level Up Challenge, and 3-month 1:1 coaching from Bangalore. Works from the Co-Active Coaching framework.",
+    "Vipassana practitioner and 1:1 clarity coach offering 60-minute Clarity Calls and 3-month 1:1 coaching from Bangalore. Follows the Co-Active Coaching method.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Bangalore",
